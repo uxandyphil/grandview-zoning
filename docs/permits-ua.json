@@ -1,12 +1,5764 @@
 {
-  "updated": "2026-11-27T23:26:11.138Z",
+  "updated": "2026-11-28T15:36:29.145Z",
   "city": "Upper Arlington",
-  "record_numbers": null,
+  "record_numbers": [
+    {
+      "prefix": "",
+      "sep1": "",
+      "ylen": 2,
+      "sep2": "-",
+      "pad": 0
+    }
+  ],
+  "search_note": {
+    "first": "failed (HTTP 403), then ok",
+    "borrowed": true,
+    "26 newest": 0,
+    "26 found": 0,
+    "25 newest": 0,
+    "25 found": 0,
+    "searches": 48,
+    "refused": null,
+    "api": "api-east.viewpointcloud.com/v2/upperarlingtonoh"
+  },
   "record_fields": null,
-  "record_form": null,
-  "record_forms": {},
+  "record_form": [
+    {
+      "section": "",
+      "label": "Name",
+      "filled": true
+    },
+    {
+      "section": "Contractor Information",
+      "label": "Company Name",
+      "filled": true
+    },
+    {
+      "section": "Contractor Information",
+      "label": "Job Contact Name",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Type",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Scope",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Value of Work",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Square Footage",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Use Group",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Project Description",
+      "filled": true
+    },
+    {
+      "section": "Project Information",
+      "label": "Permit Checklist",
+      "filled": true
+    }
+  ],
+  "record_forms": {
+    "Building Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Company Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Job Contact Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Scope",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Square Footage",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Use Group",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Permit Checklist",
+        "filled": true
+      }
+    ],
+    "Resident Activity Guide Opt-Out": [
+      {
+        "section": "",
+        "label": "Title",
+        "filled": false
+      },
+      {
+        "section": "",
+        "label": "Description",
+        "filled": false
+      }
+    ],
+    "Right Of Way Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Start Date",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Are you cutting or replacing a portion of the street as part of this project?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Will you need to block a street or provide traffic control for more than two hou",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Will a steel plate be needed?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Will traffic lanes be impacted within 300-feet of a signalized intersection?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Site Location",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Underground Work Type",
+        "filled": true
+      }
+    ],
+    "Property or Zoning Complaint": [
+      {
+        "section": "",
+        "label": "Complaint Type",
+        "filled": true
+      }
+    ],
+    "Informal BZAP Review": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Work Session Review Date",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Nature of the Request",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Potential Variances",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Questions for the Board to answer",
+        "filled": true
+      }
+    ],
+    "Fence Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Company Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contact Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Contracted Price of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Fence Location",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Lineal Feet",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Fence Material",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Fence Height (in feet)",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Is the finished side facing out?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Will this Fence enclose a Swimming Pool?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Is the fence located in front of the house?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Confirm the Proposed Fence will not obstruct a Manhole",
+        "filled": true
+      }
+    ],
+    "Variance Application": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Variance Information",
+        "label": "Acknowledgement: I or a representative will be present at the BZAP hearing.",
+        "filled": true
+      }
+    ],
+    "Demolition Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type of Structure",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Demolition Option",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Projected Start Date",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Is this a Contributing Historic Structure?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Demolition Company Name",
+        "filled": true
+      }
+    ],
+    "Plumbing Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Company Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Job Contact Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Number of Fixtures & Hot Water Tanks",
+        "filled": true
+      }
+    ],
+    "HVAC Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Company Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Phone",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      }
+    ],
+    "Gas Line Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Number of Gas Stops",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      }
+    ],
+    "Electrical Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Email",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Square Footage of Improved Area",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      }
+    ],
+    "Certificate of Zoning Compliance": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Square Footage of Project",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Is this for a like-for-like patio replacement?",
+        "filled": true
+      }
+    ],
+    "Street Tree Work Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Name of Arborist or Contractor",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor E-Mail Address",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Location of Tree(s)",
+        "filled": true
+      }
+    ],
+    "Sewer Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Company Name",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Type of Project",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Is this a Sewer Repair, Tap or Disconnect?",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Is this for a new or replacement structure on an existing lot?",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Is the water tap for this existing building being increased in size?",
+        "filled": true
+      }
+    ],
+    "Curb, Driveway, Driveway Apron and/or Sidewalk Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Email",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Field Contact (Name, Phone Number)",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type of Project",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "New or replacement work?",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Material Used",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Scope of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Contracted Price of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Is the driveway being replaced like-for-like or expanded?",
+        "filled": true
+      }
+    ],
+    "Outdoor Pool Group Admission": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Groups consist of 20-75 guests. Groups that exceed 75 patrons would need to rese",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Groups must be pre-registered and approved at least 2 weeks prior to the intende",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "City of Upper Arlington pool passholders are admitted at no additional charge. E",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "The City of Upper Arlington reserves the right to deny access to any group that ",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Children who are not independent swimmers or able to swim independently are requ",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Title",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Group/Facility",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Phone",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Digital Signature",
+        "filled": true
+      }
+    ],
+    "Special Event Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Name of Event",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Date of Event",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Location of Event",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Park Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Specific location within the Park",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Time of Event",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Setup Date",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Setup Time Range",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Teardown Date",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Teardown Time Range",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Event Description",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Anticipated Attendance",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Previous Year Attendance",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you charge admission or participation fees?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Security & first aid procedures",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you have an on-site provider of primary first aid?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you request on-site Upper Arlington Emergency Medical Service?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you request Upper Arlington Police for event security or parking?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Please describe your traffic, parking and overflow plan",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you request that any street(s) be closed?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will promotional signage be placed on-site prior to the event?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Describe your clean-up plans both during and after the event",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you have a dumpster delivered to the event?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you provide portable toilets at the event?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you use electricity?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you use tents?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will other temporary structures be used (bleachers, stages, etc.)?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will any temporary amusement devices be used (inflatables, etc.)?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will you have music?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Will food be sold at your event?",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "If yes, please describe",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Applicants Signature:",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Date:",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Applicants Signature",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "Date",
+        "filled": true
+      }
+    ],
+    "Address Request": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Request Information",
+        "label": "Reason for the Request",
+        "filled": true
+      }
+    ],
+    "Block Party Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "Date of Block Party",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "Name of Street to Barricade",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "From (Name of Street)",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "To (Name of Street)",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "Start Time",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "End Time",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "Contact Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Event Information",
+        "label": "Address Where Barricades Should be Delivered",
+        "filled": true
+      }
+    ]
+  },
   "record_shapes": null,
-  "record_status": null,
-  "record_apis": null,
-  "permits": []
+  "record_status": {
+    "{id}": 500,
+    "conditions_maps": 500,
+    "form_field_entries": "Failed to fetch",
+    "form_fields": "Failed to fetch",
+    "form_sections": "Failed to fetch",
+    "docs": "Failed to fetch",
+    "multi_entry_item_entries": "Failed to fetch",
+    "multi_entry_items": "Failed to fetch",
+    "locations": "Failed to fetch",
+    "record_attachments": "Failed to fetch"
+  },
+  "record_apis": [],
+  "permits": [
+    {
+      "number": "Record 26-5640",
+      "type": "Building Permit",
+      "entity_id": "201895646",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201895646",
+      "address": "4661 SAWMILL RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Construction 1"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5308",
+      "type": "Building Permit",
+      "entity_id": "201895103",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201895103",
+      "address": "1827 KING AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Corps 1 Construction"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "AG-26-1",
+      "type": "Resident Activity Guide Opt-Out",
+      "entity_id": "201895042",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201895042",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5107",
+      "type": "Building Permit",
+      "entity_id": "201894882",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894882",
+      "address": "3260 AVALON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Metro Renovations 12"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5105",
+      "type": "Building Permit",
+      "entity_id": "201894880",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894880",
+      "address": "3260 AVALON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Metro Renovations 12"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5056",
+      "type": "Building Permit",
+      "entity_id": "201894812",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894812",
+      "address": "1325 West Lane",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "S&S Midwest Fire Protection"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5055",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201894809",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894809",
+      "address": "26-5055 Location 3404 LEIGHTON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5052",
+      "type": "Fence Permit",
+      "entity_id": "201894807",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894807",
+      "address": "2810 FOLKSTONE RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Uptown Fence",
+        "Documents"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5051",
+      "type": "Fence Permit",
+      "entity_id": "201894801",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894801",
+      "address": "1775 ELMWOOD AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Rine Landscape Group, Inc.",
+        "Documents"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5053",
+      "type": "Variance Application",
+      "entity_id": "201894772",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894772",
+      "address": "1725 ROXBURY RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5145",
+      "type": "Demolition Permit",
+      "entity_id": "201894749",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894749",
+      "address": "1150 MILLCREEK CT",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "A-1 Dumpsters & Hauling Inc"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4957",
+      "type": "Plumbing Permit",
+      "entity_id": "201894685",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894685",
+      "address": "2279 ARLINGTON AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4617",
+      "type": "HVAC Permit",
+      "entity_id": "201894239",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894239",
+      "address": "2561 ANDOVER RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "The Waterworks"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4583",
+      "type": "Plumbing Permit",
+      "entity_id": "201894189",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894189",
+      "address": "4180 LYON DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "LIMES PLUMBING INC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4480",
+      "type": "Building Permit",
+      "entity_id": "201893987",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201893987",
+      "address": "2245 NORTH BANK DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "DAIMLER GROUP"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4361",
+      "type": "HVAC Permit",
+      "entity_id": "201893896",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201893896",
+      "address": "1353 ZOLLINGER RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "The Eco Plumbers The Eco Plumbers"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-4342",
+      "type": "Building Permit",
+      "entity_id": "201893872",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201893872",
+      "address": "2582 WEXFORD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Perfect 10 Renovations"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3895",
+      "type": "Building Permit",
+      "entity_id": "201893261",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201893261",
+      "address": "2140 FISHINGER RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Midstates Recreation LLC."
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3661",
+      "type": "Building Permit",
+      "entity_id": "201892951",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892951",
+      "address": "2245 NORTH BANK DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "DAIMLER GROUP"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3599",
+      "type": "Gas Line Permit",
+      "entity_id": "201892893",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892893",
+      "address": "4710 OLD RAVINE CT",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3588",
+      "type": "Electrical Permit",
+      "entity_id": "201892880",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892880",
+      "address": "1119 KINGSDALE TER",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Jordan Bucci / permitting coordinator"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3587",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201892879",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892879",
+      "address": "26-3587 Location 2067 HARWITCH RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3577",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201892868",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892868",
+      "address": "3872 PATRICIA DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3547",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201892828",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892828",
+      "address": "26-3547 Location 1260 CASTLETON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3527",
+      "type": "Street Tree Work Permit",
+      "entity_id": "201892800",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892800",
+      "address": "1348 LANGSTON DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3519",
+      "type": "Electrical Permit",
+      "entity_id": "201892790",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892790",
+      "address": "2551 HENTHORN RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "RICHARD JOHN HOWARD"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3518",
+      "type": "Plumbing Permit",
+      "entity_id": "201892789",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892789",
+      "address": "3974 REED RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "ATLAS BUTLER HEATING & COOLING"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3287",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201892493",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892493",
+      "address": "2571 CLARION CT",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3277",
+      "type": "Gas Line Permit",
+      "entity_id": "201892480",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892480",
+      "address": "3869 CHEVINGTON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3276",
+      "type": "Electrical Permit",
+      "entity_id": "201892479",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892479",
+      "address": "1872 STANFORD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3269",
+      "type": "Electrical Permit",
+      "entity_id": "201892466",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892466",
+      "address": "1783 GLENN AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "wolfe electric"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3252",
+      "type": "Sewer Permit",
+      "entity_id": "201892440",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892440",
+      "address": "2750 LYMINGTON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Apex Plumbing Pros"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3250",
+      "type": "Gas Line Permit",
+      "entity_id": "201892439",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892439",
+      "address": "2097 MACKENZIE DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3238",
+      "type": "HVAC Permit",
+      "entity_id": "201892426",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892426",
+      "address": "1716 DOONE RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3622",
+      "type": "Building Permit",
+      "entity_id": "201892381",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892381",
+      "address": "1871 W HENDERSON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Construction One, Inc"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3091",
+      "type": "Electrical Permit",
+      "entity_id": "201892233",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892233",
+      "address": "2673 LANE ROAD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Cross Electric LLC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3013",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201891140",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201891140",
+      "address": "26-3013 Location 3155 DERBY RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3012",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201891139",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201891139",
+      "address": "26-3012 Location 3110 DERBY RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2763",
+      "type": "Building Permit",
+      "entity_id": "201889819",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889819",
+      "address": "2031 CONCORD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2757",
+      "type": "Building Permit",
+      "entity_id": "201889731",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889731",
+      "address": "3150 TREMONT RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Priddy Amazing Builders"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2598",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201889624",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889624",
+      "address": "2553 MT HOLYOKE RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2597",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201889623",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889623",
+      "address": "26-2597 Location 1999 LANGHAM RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2596",
+      "type": "Variance Application",
+      "entity_id": "201889622",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889622",
+      "address": "2060 COLLINGSWOOD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2595",
+      "type": "Variance Application",
+      "entity_id": "201889621",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889621",
+      "address": "1715 GUILFORD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2594",
+      "type": "Plumbing Permit",
+      "entity_id": "201889620",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889620",
+      "address": "1961 BEDFORD RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "CRAZY FAST ENTERPRISES"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2593",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201889619",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889619",
+      "address": "1809 UPPER CHELSEA RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Buckeye Poured Walls"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2590",
+      "type": "Gas Line Permit",
+      "entity_id": "201889617",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889617",
+      "address": "4030 FAIRFAX DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2592",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201889616",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889616",
+      "address": "1327 LONDON DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Elite Home remodeling Elite"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2569",
+      "type": "Sewer Permit",
+      "entity_id": "201889582",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889582",
+      "address": "4430 REED RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Calhoun Plumbing"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2567",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201889579",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889579",
+      "address": "1810 ASHLAND AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2566",
+      "type": "Fence Permit",
+      "entity_id": "201889577",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889577",
+      "address": "3154 NORTH STAR RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Owner project",
+        "Documents"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2564",
+      "type": "HVAC Permit",
+      "entity_id": "201889576",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889576",
+      "address": "1360 FRIAR LN",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "PAUL J SCHWERLING II"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2565",
+      "type": "Outdoor Pool Group Admission",
+      "entity_id": "201889575",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889575",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2563",
+      "type": "Electrical Permit",
+      "entity_id": "201889573",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889573",
+      "address": "3200 Tremont RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "RICHARD JOHN HOWARD"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2560",
+      "type": "HVAC Permit",
+      "entity_id": "201889570",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889570",
+      "address": "2338 TREMONT RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Alayna Nutter"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2599",
+      "type": "Electrical Permit",
+      "entity_id": "201889537",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889537",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1987",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201888803",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888803",
+      "address": "26-1987 Location 3895 HILLVIEW DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1966",
+      "type": "HVAC Permit",
+      "entity_id": "201888779",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888779",
+      "address": "1603 W. LANE AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "NICKOLAS R FANELLY"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1934",
+      "type": "Address Request",
+      "entity_id": "201888726",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888726",
+      "address": "1871 W HENDERSON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1923",
+      "type": "Building Permit",
+      "entity_id": "201888713",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888713",
+      "address": "4579 ARLINGATE DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Muth and Company Roofing"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1915",
+      "type": "Electrical Permit",
+      "entity_id": "201888700",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888700",
+      "address": "2976 AVALON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1906",
+      "type": "Building Permit",
+      "entity_id": "201888692",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888692",
+      "address": "3499 SUNSET DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Shly Decks LLC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2176",
+      "type": "Building Permit",
+      "entity_id": "201888486",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888486",
+      "address": "1880 NORTHAM RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Sweet Meadow Farm Drainage LLc"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1681",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201888393",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888393",
+      "address": "2498 WELLESLEY DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Pullins Blacktop"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1660",
+      "type": "Plumbing Permit",
+      "entity_id": "201888366",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888366",
+      "address": "2690 EDINGTON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "ATLAS BUTLER HEATING & COOLING"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1651",
+      "type": "Sewer Permit",
+      "entity_id": "201888353",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888353",
+      "address": "4001 KIOKA AVE",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "ECO PLUMBERS"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1650",
+      "type": "Fence Permit",
+      "entity_id": "201888340",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888340",
+      "address": "1945 MILDEN RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Chads Maint Serv",
+        "Documents"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1628",
+      "type": "Building Permit",
+      "entity_id": "201888313",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888313",
+      "address": "2614 BRANDON RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "DERRICK LAYER CUSTOM HOMES & REMODELING"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1614",
+      "type": "Plumbing Permit",
+      "entity_id": "201888289",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888289",
+      "address": "1550 COLLEGE HILL DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "RIGHTWAY PLUMBING"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1603",
+      "type": "Plumbing Permit",
+      "entity_id": "201888276",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888276",
+      "address": "1485 LAFAYETTE DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "JACK L WOODS PLUMBING"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1523",
+      "type": "Building Permit",
+      "entity_id": "201888148",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888148",
+      "address": "2563 BERWYN RD",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Moment Construction"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1903",
+      "type": "Building Permit",
+      "entity_id": "201887904",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887904",
+      "address": "3497 SUNSET DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Shly Decks LLC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1902",
+      "type": "Building Permit",
+      "entity_id": "201887903",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887903",
+      "address": "3493 SUNSET DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Shly Decks LLC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1901",
+      "type": "Building Permit",
+      "entity_id": "201887901",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887901",
+      "address": "3491 SUNSET DR",
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [
+        "Shly Decks LLC"
+      ],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1317",
+      "type": "Electrical Permit",
+      "entity_id": "201887852",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887852",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1316",
+      "type": "Electrical Permit",
+      "entity_id": "201887851",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887851",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1315",
+      "type": "Plumbing Permit",
+      "entity_id": "201887849",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887849",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1313",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887847",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887847",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1312",
+      "type": "HVAC Permit",
+      "entity_id": "201887845",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887845",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1310",
+      "type": "Electrical Permit",
+      "entity_id": "201887843",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887843",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1311",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201887828",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887828",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1288",
+      "type": "Electrical Permit",
+      "entity_id": "201887810",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887810",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1286",
+      "type": "HVAC Permit",
+      "entity_id": "201887809",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887809",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1285",
+      "type": "Building Permit",
+      "entity_id": "201887807",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887807",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1284",
+      "type": "Plumbing Permit",
+      "entity_id": "201887805",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887805",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1282",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201887802",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887802",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1249",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887749",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887749",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1271",
+      "type": "Building Permit",
+      "entity_id": "201887739",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887739",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1224",
+      "type": "Electrical Permit",
+      "entity_id": "201887710",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887710",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1187",
+      "type": "Plumbing Permit",
+      "entity_id": "201887659",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887659",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1180",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887646",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887646",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1171",
+      "type": "Plumbing Permit",
+      "entity_id": "201887633",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887633",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1166",
+      "type": "Fence Permit",
+      "entity_id": "201887620",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887620",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1157",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201887606",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887606",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1146",
+      "type": "Fence Permit",
+      "entity_id": "201887583",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887583",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1113",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887543",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887543",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1101",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887530",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887530",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1138",
+      "type": "Building Permit",
+      "entity_id": "201887507",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887507",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1085",
+      "type": "Plumbing Permit",
+      "entity_id": "201887503",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887503",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1081",
+      "type": "Fence Permit",
+      "entity_id": "201887493",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887493",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1068",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887466",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887466",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1059",
+      "type": "HVAC Permit",
+      "entity_id": "201887453",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887453",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1043",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887413",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887413",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1033",
+      "type": "Fence Permit",
+      "entity_id": "201887400",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887400",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1013",
+      "type": "Plumbing Permit",
+      "entity_id": "201887376",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887376",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-993",
+      "type": "Electrical Permit",
+      "entity_id": "201887349",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887349",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-978",
+      "type": "Fence Permit",
+      "entity_id": "201887336",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887336",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-983",
+      "type": "Plumbing Permit",
+      "entity_id": "201887323",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887323",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-959",
+      "type": "Plumbing Permit",
+      "entity_id": "201887309",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887309",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-929",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887260",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887260",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-928",
+      "type": "Sewer Permit",
+      "entity_id": "201887259",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887259",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-911",
+      "type": "Plumbing Permit",
+      "entity_id": "201887233",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887233",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-860",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887170",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887170",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-859",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887169",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887169",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-847",
+      "type": "Plumbing Permit",
+      "entity_id": "201887156",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887156",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-838",
+      "type": "Fence Permit",
+      "entity_id": "201887143",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887143",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-831",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887130",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887130",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-830",
+      "type": "Electrical Permit",
+      "entity_id": "201887129",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887129",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-824",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887116",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887116",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-771",
+      "type": "Electrical Permit",
+      "entity_id": "201887040",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887040",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-769",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201887039",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887039",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-757",
+      "type": "Commercial Fire Permits",
+      "entity_id": "201887026",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887026",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-778",
+      "type": "Building Permit",
+      "entity_id": "201887024",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887024",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-745",
+      "type": "Electrical Permit",
+      "entity_id": "201887013",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887013",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-797",
+      "type": "Electrical Permit",
+      "entity_id": "201887000",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887000",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-731",
+      "type": "Building Permit",
+      "entity_id": "201886993",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886993",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-722",
+      "type": "Fence Permit",
+      "entity_id": "201886980",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886980",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-704",
+      "type": "Street Tree Work Permit",
+      "entity_id": "201886953",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886953",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-695",
+      "type": "HVAC Permit",
+      "entity_id": "201886940",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886940",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-694",
+      "type": "Fence Permit",
+      "entity_id": "201886939",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886939",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-679",
+      "type": "HVAC Permit",
+      "entity_id": "201886914",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886914",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-678",
+      "type": "HVAC Permit",
+      "entity_id": "201886912",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886912",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-676",
+      "type": "HVAC Permit",
+      "entity_id": "201886911",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886911",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-674",
+      "type": "Fence Permit",
+      "entity_id": "201886906",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886906",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-673",
+      "type": "Plumbing Permit",
+      "entity_id": "201886903",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886903",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-649",
+      "type": "Building Permit",
+      "entity_id": "201886868",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886868",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-648",
+      "type": "Plumbing Permit",
+      "entity_id": "201886867",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886867",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-646",
+      "type": "Building Permit",
+      "entity_id": "201886859",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886859",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-645",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886858",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886858",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-643",
+      "type": "Plumbing Permit",
+      "entity_id": "201886856",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886856",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-642",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886855",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886855",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-641",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886854",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886854",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-640",
+      "type": "Sign Permit",
+      "entity_id": "201886852",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886852",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-638",
+      "type": "HVAC Permit",
+      "entity_id": "201886850",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886850",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-637",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886849",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886849",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-626",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201886836",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886836",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-616",
+      "type": "HVAC Permit",
+      "entity_id": "201886823",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886823",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-605",
+      "type": "Plumbing Permit",
+      "entity_id": "201886809",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886809",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-540",
+      "type": "Plumbing Permit",
+      "entity_id": "201886720",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886720",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-539",
+      "type": "Building Permit",
+      "entity_id": "201886719",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886719",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-515",
+      "type": "Sewer Permit",
+      "entity_id": "201886683",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886683",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-505",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886664",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886664",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-479",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201886630",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886630",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-478",
+      "type": "Electrical Permit",
+      "entity_id": "201886629",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886629",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-452",
+      "type": "Electrical Permit",
+      "entity_id": "201886593",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886593",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-356",
+      "type": "HVAC Permit",
+      "entity_id": "201886465",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886465",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-671",
+      "type": "Special Event Permit",
+      "entity_id": "201886432",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886432",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-321",
+      "type": "HVAC Permit",
+      "entity_id": "201886410",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886410",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-259",
+      "type": "Park Use Permit",
+      "entity_id": "201886326",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886326",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-256",
+      "type": "HVAC Permit",
+      "entity_id": "201886282",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886282",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-340",
+      "type": "Building Permit",
+      "entity_id": "201886219",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886219",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-165",
+      "type": "Building Permit",
+      "entity_id": "201886180",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886180",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-131",
+      "type": "Plumbing Permit",
+      "entity_id": "201886134",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886134",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-128",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886124",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886124",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-114",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201886100",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886100",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-110",
+      "type": "Building Permit",
+      "entity_id": "201886096",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886096",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-99",
+      "type": "HVAC Permit",
+      "entity_id": "201886076",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886076",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-70",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201886036",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886036",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-67",
+      "type": "Building Permit",
+      "entity_id": "201886023",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886023",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-54",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201886009",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886009",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-41",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201885989",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885989",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-35",
+      "type": "Right Of Way Permit",
+      "entity_id": "201885973",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885973",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-32",
+      "type": "HVAC Permit",
+      "entity_id": "201885971",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885971",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-16",
+      "type": "Electrical Permit",
+      "entity_id": "201885944",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885944",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-12",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201885938",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885938",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-11",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201885937",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885937",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-10",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201885934",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885934",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-8",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201885932",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885932",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-6",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201885928",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885928",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-5",
+      "type": "HVAC Permit",
+      "entity_id": "201885927",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885927",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-4",
+      "type": "HVAC Permit",
+      "entity_id": "201885926",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885926",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-2",
+      "type": "Right Of Way Permit",
+      "entity_id": "201885925",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885925",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201885922",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885922",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5708",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201885690",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885690",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5679",
+      "type": "Electrical Permit",
+      "entity_id": "201885609",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885609",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5620",
+      "type": "Electrical Permit",
+      "entity_id": "201885496",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885496",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5614",
+      "type": "Building Permit",
+      "entity_id": "201885485",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885485",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-64",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201885462",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885462",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5537",
+      "type": "Electrical Permit",
+      "entity_id": "201885326",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201885326",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5134",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201884480",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884480",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5086",
+      "type": "Electrical Permit",
+      "entity_id": "201884413",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884413",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4964",
+      "type": "Building Permit",
+      "entity_id": "201884259",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884259",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4957",
+      "type": "Building Permit",
+      "entity_id": "201884233",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884233",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4916",
+      "type": "Building Permit",
+      "entity_id": "201884192",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884192",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4874",
+      "type": "Electrical Permit",
+      "entity_id": "201884156",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884156",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5744",
+      "type": "Building Permit",
+      "entity_id": "201884102",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884102",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4832",
+      "type": "Electrical Permit",
+      "entity_id": "201884093",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201884093",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4659",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201883890",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883890",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4569",
+      "type": "Park Use Permit",
+      "entity_id": "201883759",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883759",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4479",
+      "type": "Electrical Permit",
+      "entity_id": "201883643",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883643",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4405",
+      "type": "Electrical Permit",
+      "entity_id": "201883553",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883553",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4362",
+      "type": "Building Permit",
+      "entity_id": "201883503",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883503",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4360",
+      "type": "Building Permit",
+      "entity_id": "201883500",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883500",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4314",
+      "type": "Electrical Permit",
+      "entity_id": "201883436",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883436",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4302",
+      "type": "Electrical Permit",
+      "entity_id": "201883423",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883423",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4255",
+      "type": "Building Permit",
+      "entity_id": "201883357",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883357",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4037",
+      "type": "Electrical Permit",
+      "entity_id": "201883076",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201883076",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3793",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201882769",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882769",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3761",
+      "type": "Building Permit",
+      "entity_id": "201882721",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882721",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3760",
+      "type": "Building Permit",
+      "entity_id": "201882713",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882713",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3597",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201882499",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882499",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3581",
+      "type": "Electrical Permit",
+      "entity_id": "201882486",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882486",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3563",
+      "type": "HVAC Permit",
+      "entity_id": "201882460",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882460",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3545",
+      "type": "Electrical Permit",
+      "entity_id": "201882433",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882433",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3537",
+      "type": "HVAC Permit",
+      "entity_id": "201882425",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882425",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3533",
+      "type": "Commercial Fire Permits",
+      "entity_id": "201882420",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882420",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3541",
+      "type": "HVAC Permit",
+      "entity_id": "201882419",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882419",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3515",
+      "type": "Plumbing Permit",
+      "entity_id": "201882396",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882396",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3505",
+      "type": "Electrical Permit",
+      "entity_id": "201882383",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882383",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3289",
+      "type": "Plumbing Permit",
+      "entity_id": "201882086",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882086",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3278",
+      "type": "Electrical Permit",
+      "entity_id": "201882073",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882073",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3268",
+      "type": "Right Of Way Permit",
+      "entity_id": "201882059",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882059",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3248",
+      "type": "Plumbing Permit",
+      "entity_id": "201882033",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882033",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3234",
+      "type": "Tent Permit",
+      "entity_id": "201882006",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201882006",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3227",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201881999",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881999",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3217",
+      "type": "Plumbing Permit",
+      "entity_id": "201881986",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881986",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-3230",
+      "type": "Building Permit",
+      "entity_id": "201881973",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881973",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2599",
+      "type": "Request for Water Service",
+      "entity_id": "201881200",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881200",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2598",
+      "type": "Building Permit",
+      "entity_id": "201881199",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881199",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2597",
+      "type": "Request for Water Service",
+      "entity_id": "201881198",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881198",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2595",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201881195",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881195",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2594",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201881194",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881194",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2593",
+      "type": "Park Use Permit",
+      "entity_id": "201881193",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881193",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2592",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201881192",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881192",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2591",
+      "type": "Electrical Permit",
+      "entity_id": "201881190",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881190",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2568",
+      "type": "Electrical Permit",
+      "entity_id": "201881155",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881155",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2565",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201881154",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881154",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2564",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201881153",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881153",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2567",
+      "type": "Building Permit",
+      "entity_id": "201881152",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881152",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2563",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201881151",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881151",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2561",
+      "type": "HVAC Permit",
+      "entity_id": "201881150",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881150",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2560",
+      "type": "Plumbing Permit",
+      "entity_id": "201881149",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881149",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2562",
+      "type": "HVAC Permit",
+      "entity_id": "201881086",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881086",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2566",
+      "type": "Building Permit",
+      "entity_id": "201881035",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201881035",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2139",
+      "type": "Building Permit",
+      "entity_id": "201880587",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880587",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2136",
+      "type": "Building Permit",
+      "entity_id": "201880583",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880583",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2083",
+      "type": "Building Permit",
+      "entity_id": "201880524",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880524",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1994",
+      "type": "Electrical Permit",
+      "entity_id": "201880426",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880426",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1977",
+      "type": "Electrical Permit",
+      "entity_id": "201880400",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880400",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1945",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201880350",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880350",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1944",
+      "type": "Electrical Permit",
+      "entity_id": "201880349",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880349",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1950",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201880336",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880336",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1923",
+      "type": "Fence Permit",
+      "entity_id": "201880323",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880323",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1913",
+      "type": "Fence Permit",
+      "entity_id": "201880309",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880309",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1905",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201880299",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880299",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1684",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201880013",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880013",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1673",
+      "type": "Fence Permit",
+      "entity_id": "201880000",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201880000",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1660",
+      "type": "Electrical Permit",
+      "entity_id": "201879983",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879983",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1652",
+      "type": "Plumbing Permit",
+      "entity_id": "201879970",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879970",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1651",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201879969",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879969",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1631",
+      "type": "Solicitation Permit",
+      "entity_id": "201879943",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879943",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1617",
+      "type": "Sewer Permit",
+      "entity_id": "201879930",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879930",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1611",
+      "type": "HVAC Permit",
+      "entity_id": "201879916",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879916",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1599",
+      "type": "Park Use Permit",
+      "entity_id": "201879903",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879903",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1319",
+      "type": "Building Permit",
+      "entity_id": "201879536",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879536",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1318",
+      "type": "Fence Permit",
+      "entity_id": "201879533",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879533",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1316",
+      "type": "Electrical Permit",
+      "entity_id": "201879529",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879529",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1314",
+      "type": "Right Of Way Permit",
+      "entity_id": "201879528",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879528",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1313",
+      "type": "Park Use Permit",
+      "entity_id": "201879526",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879526",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1311",
+      "type": "Park Use Permit",
+      "entity_id": "201879525",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879525",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1290",
+      "type": "HVAC Permit",
+      "entity_id": "201879493",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879493",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1289",
+      "type": "Right Of Way Permit",
+      "entity_id": "201879491",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879491",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1288",
+      "type": "Plumbing Permit",
+      "entity_id": "201879490",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879490",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1287",
+      "type": "HVAC Permit",
+      "entity_id": "201879489",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879489",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1286",
+      "type": "Building Permit",
+      "entity_id": "201879486",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879486",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1284",
+      "type": "HVAC Permit",
+      "entity_id": "201879484",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879484",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1283",
+      "type": "Right Of Way Permit",
+      "entity_id": "201879483",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879483",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1282",
+      "type": "Plumbing Permit",
+      "entity_id": "201879481",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879481",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1281",
+      "type": "Request for Water Service",
+      "entity_id": "201879480",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879480",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1280",
+      "type": "Request for Water Service",
+      "entity_id": "201879479",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879479",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1233",
+      "type": "Plumbing Permit",
+      "entity_id": "201879400",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879400",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1224",
+      "type": "Electrical Permit",
+      "entity_id": "201879389",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879389",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1205",
+      "type": "Right Of Way Permit",
+      "entity_id": "201879363",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879363",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1195",
+      "type": "HVAC Permit",
+      "entity_id": "201879350",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879350",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1189",
+      "type": "Plumbing Permit",
+      "entity_id": "201879336",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879336",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1175",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201879323",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879323",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1149",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201879286",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879286",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1127",
+      "type": "Plumbing Permit",
+      "entity_id": "201879259",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879259",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1117",
+      "type": "Electrical Permit",
+      "entity_id": "201879246",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879246",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1098",
+      "type": "Electrical Permit",
+      "entity_id": "201879219",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879219",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1040",
+      "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
+      "entity_id": "201879130",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879130",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1039",
+      "type": "Electrical Permit",
+      "entity_id": "201879129",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879129",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1024",
+      "type": "Right Of Way Permit",
+      "entity_id": "201879093",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879093",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1026",
+      "type": "HVAC Permit",
+      "entity_id": "201879080",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879080",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1017",
+      "type": "HVAC Permit",
+      "entity_id": "201879079",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879079",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-999",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201879053",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879053",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-990",
+      "type": "Plumbing Permit",
+      "entity_id": "201879039",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879039",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-976",
+      "type": "Building Permit",
+      "entity_id": "201879013",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879013",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-967",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201879000",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201879000",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-963",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201878993",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878993",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-948",
+      "type": "HVAC Permit",
+      "entity_id": "201878966",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878966",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-929",
+      "type": "Request for Water Service",
+      "entity_id": "201878940",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878940",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-921",
+      "type": "HVAC Permit",
+      "entity_id": "201878926",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878926",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-904",
+      "type": "Plumbing Permit",
+      "entity_id": "201878900",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878900",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-874",
+      "type": "Electrical Permit",
+      "entity_id": "201878863",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878863",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-859",
+      "type": "Building Permit",
+      "entity_id": "201878850",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878850",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-858",
+      "type": "Sewer Permit",
+      "entity_id": "201878849",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878849",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-847",
+      "type": "Fence Permit",
+      "entity_id": "201878836",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878836",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-834",
+      "type": "HVAC Permit",
+      "entity_id": "201878823",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878823",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-820",
+      "type": "Electrical Permit",
+      "entity_id": "201878810",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878810",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-819",
+      "type": "HVAC Permit",
+      "entity_id": "201878809",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878809",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-801",
+      "type": "Building Permit",
+      "entity_id": "201878786",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878786",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-794",
+      "type": "Right Of Way Permit",
+      "entity_id": "201878773",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878773",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-783",
+      "type": "Plumbing Permit",
+      "entity_id": "201878760",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878760",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-773",
+      "type": "Electrical Permit",
+      "entity_id": "201878746",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878746",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-757",
+      "type": "Electrical Permit",
+      "entity_id": "201878720",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878720",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-756",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201878719",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878719",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-731",
+      "type": "Plumbing Permit",
+      "entity_id": "201878683",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878683",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-692",
+      "type": "Electrical Permit",
+      "entity_id": "201878630",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878630",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-683",
+      "type": "HVAC Permit",
+      "entity_id": "201878616",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878616",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-679",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201878611",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878611",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-678",
+      "type": "HVAC Permit",
+      "entity_id": "201878610",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878610",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-677",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201878609",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878609",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-676",
+      "type": "Certificate of Zoning Compliance",
+      "entity_id": "201878608",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878608",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-675",
+      "type": "Building Permit",
+      "entity_id": "201878606",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878606",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-673",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201878603",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878603",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-672",
+      "type": "HVAC Permit",
+      "entity_id": "201878602",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878602",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-671",
+      "type": "Fence Permit",
+      "entity_id": "201878594",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878594",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-649",
+      "type": "Right Of Way Permit",
+      "entity_id": "201878549",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878549",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-648",
+      "type": "Electrical Permit",
+      "entity_id": "201878548",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878548",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-647",
+      "type": "Electrical Permit",
+      "entity_id": "201878547",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878547",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-646",
+      "type": "Plumbing Permit",
+      "entity_id": "201878546",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878546",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-645",
+      "type": "Building Permit",
+      "entity_id": "201878545",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878545",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-643",
+      "type": "Street Tree Work Permit",
+      "entity_id": "201878543",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878543",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-642",
+      "type": "Variance Application",
+      "entity_id": "201878541",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878541",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-641",
+      "type": "HVAC Permit",
+      "entity_id": "201878540",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878540",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-640",
+      "type": "HVAC Permit",
+      "entity_id": "201878539",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878539",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-633",
+      "type": "Electrical Permit",
+      "entity_id": "201878526",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878526",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-624",
+      "type": "Plumbing Permit",
+      "entity_id": "201878513",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878513",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-595",
+      "type": "Outdoor Entertainment Permit (Noise)",
+      "entity_id": "201878476",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878476",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-387",
+      "type": "Building Permit",
+      "entity_id": "201878183",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878183",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-329",
+      "type": "Right Of Way Permit",
+      "entity_id": "201878126",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878126",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-259",
+      "type": "HVAC Permit",
+      "entity_id": "201878021",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878021",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-256",
+      "type": "Variance Application",
+      "entity_id": "201878017",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201878017",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-241",
+      "type": "Building Permit",
+      "entity_id": "201877999",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877999",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-216",
+      "type": "Building Permit",
+      "entity_id": "201877948",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877948",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-131",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201877849",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877849",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-128",
+      "type": "Plumbing Permit",
+      "entity_id": "201877845",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877845",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-120",
+      "type": "HVAC Permit",
+      "entity_id": "201877833",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877833",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-113",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201877819",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877819",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-294",
+      "type": "Building Permit",
+      "entity_id": "201877800",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877800",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-100",
+      "type": "Plumbing Permit",
+      "entity_id": "201877796",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877796",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-80",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201877770",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877770",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-79",
+      "type": "Plumbing Permit",
+      "entity_id": "201877769",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877769",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-67",
+      "type": "HVAC Permit",
+      "entity_id": "201877755",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877755",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-64",
+      "type": "Building Permit",
+      "entity_id": "201877750",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877750",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-35",
+      "type": "Building Permit",
+      "entity_id": "201877712",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877712",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-25",
+      "type": "Gas Line Permit",
+      "entity_id": "201877699",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877699",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-19",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201877693",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877693",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-12",
+      "type": "HVAC Permit",
+      "entity_id": "201877685",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877685",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-11",
+      "type": "Plumbing Permit",
+      "entity_id": "201877684",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877684",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-9",
+      "type": "Property or Zoning Complaint",
+      "entity_id": "201877681",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877681",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-8",
+      "type": "Commercial Fire Permits",
+      "entity_id": "201877680",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877680",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-7",
+      "type": "HVAC Permit",
+      "entity_id": "201877679",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877679",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-6",
+      "type": "Plumbing Permit",
+      "entity_id": "201877678",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877678",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-5",
+      "type": "HVAC Permit",
+      "entity_id": "201877676",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877676",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-4",
+      "type": "Electrical Permit",
+      "entity_id": "201877670",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877670",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-2",
+      "type": "Electrical Permit",
+      "entity_id": "201877664",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877664",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-1",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201877659",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201877659",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 25-168",
+      "type": "PLAY UA Financial Assistance Application",
+      "entity_id": "201870823",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201870823",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-1289",
+      "type": "Electrical Permit",
+      "entity_id": "201832180",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201832180",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 19-26",
+      "type": "Plumbing Permit",
+      "entity_id": "201815604",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201815604",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 19-25",
+      "type": "Building Permit",
+      "entity_id": "201814767",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201814767",
+      "address": null,
+      "date": null,
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": false
+    },
+    {
+      "number": "Record 26-5054",
+      "type": "Informal BZAP Review",
+      "entity_id": "201894808",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894808",
+      "address": "1725 ROXBURY RD",
+      "date": "2026-11-04",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5059",
+      "type": "Right Of Way Permit",
+      "entity_id": "201894817",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894817",
+      "address": "4247 LYON DR",
+      "date": "2026-10-23",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-5057",
+      "type": "Right Of Way Permit",
+      "entity_id": "201894816",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201894816",
+      "address": "2475 STONEHAVEN CT",
+      "date": "2026-10-23",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-2568",
+      "type": "Special Event Permit",
+      "entity_id": "201889549",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201889549",
+      "address": null,
+      "date": "2026-09-07",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-3295",
+      "type": "Right Of Way Permit",
+      "entity_id": "201892503",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201892503",
+      "address": "2151 DORSET RD",
+      "date": "2026-07-30",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1442",
+      "type": "Block Party Permit",
+      "entity_id": "201888030",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201888030",
+      "address": "1561 GUILFORD RD",
+      "date": "2026-07-03",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    }
+  ]
 }
