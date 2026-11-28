@@ -1,8 +1,15 @@
 {
-  "updated": "2026-11-28T12:00:18.070Z",
+  "updated": "2026-11-28T15:25:30.133Z",
   "city": "Grandview Heights",
   "record_numbers": null,
-  "record_fields": [],
+  "search_note": {
+    "first": "failed (HTTP 403), then ok",
+    "borrowed": true,
+    "searches": 230,
+    "refused": null,
+    "api": "api-east.viewpointcloud.com/v2/grandviewheightsoh"
+  },
+  "record_fields": null,
   "record_form": [
     {
       "section": "",
@@ -10,58 +17,25 @@
       "filled": true
     },
     {
-      "section": "Project Information",
-      "label": "In which City or Village are you applying for a Permit?",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Who is performing the work?",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Occupancy Type",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Estimated Project Cost",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Square Footage of Work Area",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Project Description",
-      "filled": false
-    },
-    {
-      "section": "Project Information",
-      "label": "Is this part of a building project or a stand alone project?",
-      "filled": false
-    },
-    {
-      "section": "Property Owner Contact Information",
-      "label": "Email Address",
-      "filled": false
-    },
-    {
-      "section": "Property Owner Contact Information",
-      "label": "Telephone Number",
-      "filled": false
-    },
-    {
-      "section": "Property Owner Contact Information",
-      "label": "I hereby certify that I have read and understand the entire contents of this app",
+      "section": "",
+      "label": "In consideration given, the Applicant agrees to install said work in all respect",
       "filled": false
     }
   ],
   "record_forms": {
-    "HVAC Permit": [
+    "Fence Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "",
+        "label": "In consideration given, the Applicant agrees to install said work in all respect",
+        "filled": false
+      }
+    ],
+    "Electrical Permit": [
       {
         "section": "",
         "label": "Name",
@@ -74,12 +48,12 @@
       },
       {
         "section": "Project Information",
-        "label": "Who is performing the work?",
+        "label": "Occupancy Type",
         "filled": false
       },
       {
         "section": "Project Information",
-        "label": "Occupancy Type",
+        "label": "Who is performing the work?",
         "filled": false
       },
       {
@@ -94,17 +68,12 @@
       },
       {
         "section": "Project Information",
-        "label": "Project Description",
+        "label": "Is this part of a building project or a stand alone project",
         "filled": false
       },
       {
         "section": "Project Information",
-        "label": "Is this part of a building project or a stand alone project?",
-        "filled": false
-      },
-      {
-        "section": "Property Owner Contact Information",
-        "label": "Email Address",
+        "label": "Project Description",
         "filled": false
       },
       {
@@ -119,23 +88,8 @@
       }
     ]
   },
-  "record_shapes": {
-    "docs": [
-      "data"
-    ]
-  },
-  "record_status": {
-    "{id}": 500,
-    "conditions_maps": 500,
-    "docs": "200",
-    "form_fields": "Failed to fetch",
-    "locations": "Failed to fetch",
-    "form_field_entries": "Failed to fetch",
-    "record_attachments": "Failed to fetch",
-    "multi_entry_items": "Failed to fetch",
-    "multi_entry_item_entries": "Failed to fetch",
-    "form_sections": "Failed to fetch"
-  },
+  "record_shapes": null,
+  "record_status": null,
   "record_apis": [],
   "permits": [
     {
@@ -3078,7 +3032,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-8",
@@ -3090,7 +3046,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-23",
@@ -3102,7 +3060,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-22",
@@ -3114,7 +3074,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-7",
@@ -3126,7 +3088,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-6",
@@ -3138,7 +3102,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-21",
@@ -3150,7 +3116,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-20",
@@ -3162,7 +3130,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-19",
@@ -3174,7 +3144,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-32",
@@ -3186,43 +3158,51 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-5",
       "type": "Gas Piping Permit",
       "entity_id": "19371",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19371",
-      "address": null,
+      "address": "1068 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-4",
       "type": "Gas Piping Permit",
       "entity_id": "19370",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19370",
-      "address": null,
+      "address": "1064 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-31",
       "type": "Gas Piping Permit",
       "entity_id": "19367",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19367",
-      "address": null,
+      "address": "1058 Dublin Road",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-18",
@@ -3234,7 +3214,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-17",
@@ -3246,7 +3228,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-3",
@@ -3258,19 +3242,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-2",
       "type": "Gas Piping Permit",
       "entity_id": "19346",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19346",
-      "address": null,
+      "address": "6 STONEGATE VILLGE DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-1",
@@ -3282,7 +3270,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-30",
@@ -3294,7 +3284,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-29",
@@ -3306,19 +3298,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-16",
       "type": "Gas Piping Permit",
       "entity_id": "19327",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19327",
-      "address": null,
+      "address": "1351 WYANDOTTE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-15",
@@ -3330,19 +3326,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-14",
       "type": "Gas Piping Permit",
       "entity_id": "19325",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19325",
-      "address": null,
+      "address": "1203 LINCOLN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-13",
@@ -3354,7 +3354,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-12",
@@ -3366,7 +3368,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-28",
@@ -3378,19 +3382,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-27",
       "type": "Gas Piping Permit",
       "entity_id": "19311",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19311",
-      "address": null,
+      "address": "1056 Dublin Road",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-11",
@@ -3402,19 +3410,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-10",
       "type": "Gas Piping Permit",
       "entity_id": "19307",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19307",
-      "address": null,
+      "address": "1400 DUBLIN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-9",
@@ -3426,7 +3438,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-26",
@@ -3438,43 +3452,51 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-25",
       "type": "Gas Piping Permit",
       "entity_id": "19291",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19291",
-      "address": null,
+      "address": "1056 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "GAS-23-24",
       "type": "Gas Piping Permit",
       "entity_id": "19290",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19290",
-      "address": null,
+      "address": "1060 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T02:58:39+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-17",
       "type": "Fence Permit",
       "entity_id": "19109",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19109",
-      "address": null,
+      "address": "1376 WYANDOTTE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-16",
@@ -3486,7 +3508,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-15",
@@ -3498,19 +3522,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-51",
       "type": "Fence Permit",
       "entity_id": "19106",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19106",
-      "address": null,
+      "address": "1523 LINCOLN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-2",
@@ -3522,19 +3550,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-14",
       "type": "Fence Permit",
       "entity_id": "19089",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19089",
-      "address": null,
+      "address": "860 PALMER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-50",
@@ -3546,7 +3578,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-49",
@@ -3558,7 +3592,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-48",
@@ -3570,7 +3606,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-47",
@@ -3582,7 +3620,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-46",
@@ -3594,91 +3634,107 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-45",
       "type": "Fence Permit",
       "entity_id": "19083",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19083",
-      "address": null,
+      "address": "1056 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-44",
       "type": "Fence Permit",
       "entity_id": "19082",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19082",
-      "address": null,
+      "address": "1060 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-43",
       "type": "Fence Permit",
       "entity_id": "19081",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19081",
-      "address": null,
+      "address": "1064 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-42",
       "type": "Fence Permit",
       "entity_id": "19080",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19080",
-      "address": null,
+      "address": "1068 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-41",
       "type": "Fence Permit",
       "entity_id": "19079",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19079",
-      "address": null,
+      "address": "1074 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-40",
       "type": "Fence Permit",
       "entity_id": "19078",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19078",
-      "address": null,
+      "address": "1078 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-39",
       "type": "Fence Permit",
       "entity_id": "19077",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19077",
-      "address": null,
+      "address": "1086 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-38",
@@ -3690,7 +3746,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-37",
@@ -3702,19 +3760,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-36",
       "type": "Fence Permit",
       "entity_id": "19066",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19066",
-      "address": null,
+      "address": "826 MCCLAIN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-59",
@@ -3726,7 +3788,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-13",
@@ -3738,19 +3802,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-12",
       "type": "Fence Permit",
       "entity_id": "19046",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19046",
-      "address": null,
+      "address": "860 PALMER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-11",
@@ -3762,7 +3830,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-10",
@@ -3774,7 +3844,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-9",
@@ -3786,7 +3858,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-8",
@@ -3798,7 +3872,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-7",
@@ -3810,7 +3886,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-6",
@@ -3822,7 +3900,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-5",
@@ -3834,19 +3914,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-4",
       "type": "Fence Permit",
       "entity_id": "19038",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19038",
-      "address": null,
+      "address": "860 PALMER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-3",
@@ -3858,7 +3942,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-35",
@@ -3870,19 +3956,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-34",
       "type": "Fence Permit",
       "entity_id": "19030",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/19030",
-      "address": null,
+      "address": "881 OXLEY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-33",
@@ -3894,7 +3984,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-32",
@@ -3906,7 +3998,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-31",
@@ -3918,7 +4012,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-30",
@@ -3930,7 +4026,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-29",
@@ -3942,7 +4040,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-28",
@@ -3954,55 +4054,65 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-27",
       "type": "Fence Permit",
       "entity_id": "18991",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18991",
-      "address": null,
+      "address": "1090 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-26",
       "type": "Fence Permit",
       "entity_id": "18990",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18990",
-      "address": null,
+      "address": "1116 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-25",
       "type": "Fence Permit",
       "entity_id": "18989",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18989",
-      "address": null,
+      "address": "1110 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-24",
       "type": "Fence Permit",
       "entity_id": "18988",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18988",
-      "address": null,
+      "address": "1102 EDGEHILL RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-61",
@@ -4014,7 +4124,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-1",
@@ -4026,7 +4138,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-58",
@@ -4038,19 +4152,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-60",
       "type": "Fence Permit",
       "entity_id": "18970",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18970",
-      "address": null,
+      "address": "1215 OXLEY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-57",
@@ -4062,7 +4180,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-23",
@@ -4074,7 +4194,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-22",
@@ -4086,31 +4208,37 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-21",
       "type": "Fence Permit",
       "entity_id": "18966",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18966",
-      "address": null,
+      "address": "793 COPELAND RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-20",
       "type": "Fence Permit",
       "entity_id": "18949",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18949",
-      "address": null,
+      "address": "930-932 OXLEY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-19",
@@ -4122,7 +4250,9 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-56",
@@ -4134,19 +4264,23 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-18",
       "type": "Fence Permit",
       "entity_id": "18932",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18932",
-      "address": null,
+      "address": "937 PALMER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-55",
@@ -4158,43 +4292,51 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-54",
       "type": "Fence Permit",
       "entity_id": "18927",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18927",
-      "address": null,
+      "address": "1100-1102 MULFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-53",
       "type": "Fence Permit",
       "entity_id": "18926",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18926",
-      "address": null,
+      "address": "829 GLADDEN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "FENC-23-52",
       "type": "Fence Permit",
       "entity_id": "18925",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/18925",
-      "address": null,
+      "address": "1517 LINCOLN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T04:27:09+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "SIDE-24-1",
@@ -11247,7 +11389,7 @@
     {
       "address": "1317 WYANDOTTE AVE",
       "contractors": [
-        "Grant Baker Miller Brothers Pipe Service LLC"
+        "Miller Brothers Pipe Service LLC"
       ],
       "cv": 7,
       "date": null,
@@ -15824,9 +15966,7 @@
     },
     {
       "address": "1964 CARDIGAN AVE",
-      "contractors": [
-        "Gary E Porteus/Contractor"
-      ],
+      "contractors": [],
       "cv": 7,
       "date": "2026-08-05",
       "details": true,
@@ -21123,7 +21263,7 @@
     {
       "address": "1288 BROADVIEW AVE",
       "contractors": [
-        "Brian Egleberry - Countryside Electric"
+        "Countryside Electric"
       ],
       "cv": 7,
       "date": "2026-02-19",
@@ -26632,7 +26772,7 @@
       "type": "Electrical Permit",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/25957",
       "contractors": [
-        "Anna The Eco Plumbers"
+        "The Eco Plumbers"
       ],
       "cv": 7
     },
@@ -35184,7 +35324,7 @@
       "type": "Electrical Permit",
       "url": "https://grandviewheightsoh.portal.opengov.com/records/23346",
       "contractors": [
-        "Brian Egleberry - Countryside Electric"
+        "Countryside Electric"
       ],
       "cv": 7
     },
@@ -38850,7 +38990,9 @@
       "lon": -83.03714905832,
       "number": "H-23-173",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19481"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19481",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "2015 W Fifth Avenue",
@@ -38904,7 +39046,9 @@
       "lon": -83.049104735856,
       "number": "E-23-176",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18908"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18908",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1178 LINCOLN RD",
@@ -38958,7 +39102,9 @@
       "lon": -83.050565976991,
       "number": "E-23-175",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18907"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18907",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1367 WYANDOTTE RD",
@@ -38970,7 +39116,9 @@
       "lon": -83.055420171798,
       "number": "E-23-174",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18906"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18906",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "995 Yard Street",
@@ -38996,7 +39144,9 @@
       "lon": -83.055411434352,
       "number": "E-23-172",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18905"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18905",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1000 URLIN AVE",
@@ -39008,7 +39158,9 @@
       "lon": -83.050565976991,
       "number": "E-23-171",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18904"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18904",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1000 YARD ST",
@@ -39020,7 +39172,9 @@
       "lon": -83.02646306691,
       "number": "E-23-173",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18901"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18901",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1440 WYANDOTTE RD",
@@ -39032,7 +39186,9 @@
       "lon": -83.055411434352,
       "number": "E-23-170",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18903"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18903",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "968 WOODHILL DR",
@@ -39072,7 +39228,9 @@
       "lon": -83.048110270488,
       "number": "E-23-169",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18900"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18900",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1273 GLENN AVE",
@@ -39098,7 +39256,9 @@
       "lon": -83.026899982816,
       "number": "E-23-168",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18899"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18899",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1860 BLUFF AVE",
@@ -39110,7 +39270,9 @@
       "lon": -83.054065942648,
       "number": "E-23-167",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18898"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18898",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "882 BURR AV",
@@ -39136,7 +39298,9 @@
       "lon": -83.055546310456,
       "number": "E-23-166",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18897"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18897",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1685 W FIRST AVE",
@@ -39148,7 +39312,9 @@
       "lon": -83.05003993203,
       "number": "E-23-165",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18896"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18896",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1232 PARKWAY DR",
@@ -39160,7 +39326,9 @@
       "lon": -83.037751204926,
       "number": "E-23-164",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18894"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18894",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1292 MULFORD AVE",
@@ -39284,7 +39452,9 @@
       "lon": -83.04627878056,
       "number": "E-23-163",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18893"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18893",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1189 ASHLAND AV",
@@ -39296,7 +39466,9 @@
       "lon": -83.050590869713,
       "number": "E-23-162",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18892"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18892",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1296 BROADVIEW AVE",
@@ -40876,7 +41048,9 @@
       "lon": -83.051702162534,
       "number": "H-23-121",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19535"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19535",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1297 ELMWOOD AVE",
@@ -40938,7 +41112,9 @@
       "lon": -83.054137655212,
       "number": "H-23-120",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19534"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19534",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "7630 RED BAY CT",
@@ -40950,7 +41126,9 @@
       "lon": null,
       "number": "H-23-119",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19533"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19533",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "871 W Goodale Blvd",
@@ -40962,7 +41140,9 @@
       "lon": -83.027022301614,
       "number": "H-23-118",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19532"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19532",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1210 ELMWOOD AVE",
@@ -41014,7 +41194,9 @@
       "lon": -83.053046866757,
       "number": "H-23-117",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19531"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19531",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1335 CAMBRIDGE BLVD",
@@ -41026,7 +41208,9 @@
       "lon": -83.058189415431,
       "number": "H-23-116",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19530"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19530",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1000 YARD ST",
@@ -41086,10 +41270,12 @@
       "lon": -83.057819149521,
       "number": "H-23-115",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19529"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19529",
+      "contractors": [],
+      "cv": 7
     },
     {
-      "address": "751 NORTHWEST BLVD",
+      "address": "1285 Grandview Avenue",
       "date": "2023-08-03",
       "details": true,
       "entity_id": 19457,
@@ -41098,7 +41284,9 @@
       "lon": -83.029195041502,
       "number": "H-23-114",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19457"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19457",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1460 LINCOLN RD",
@@ -41110,7 +41298,9 @@
       "lon": -83.05646842789,
       "number": "H-23-113",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19456"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19456",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "4131 WORTH AVE",
@@ -41160,7 +41350,9 @@
       "lon": -83.055377653199,
       "number": "H-23-112",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19455"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19455",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1090 Grandview Avenue",
@@ -41172,7 +41364,9 @@
       "lon": -83.045086344269,
       "number": "H-23-111",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19454"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19454",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1576 CAMBRIDGE BLVD",
@@ -41184,7 +41378,9 @@
       "lon": -83.05762903309,
       "number": "H-23-110",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19453"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19453",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1085 BOBCAT AV",
@@ -41234,7 +41430,9 @@
       "lon": -83.050565976991,
       "number": "H-23-109",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19452"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19452",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1000 URLIN AVE",
@@ -41246,7 +41444,9 @@
       "lon": -83.050565976991,
       "number": "H-23-108",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19451"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19451",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1000 URLIN AVE",
@@ -41258,7 +41458,9 @@
       "lon": -83.050565976991,
       "number": "H-23-107",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19450"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19450",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1039 W SECOND AVE",
@@ -41270,7 +41472,9 @@
       "lon": -83.03297297532,
       "number": "H-23-106",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19448"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19448",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1056 EDGEHILL RD",
@@ -41332,7 +41536,9 @@
       "lon": -83.029336230801,
       "number": "H-23-105",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19447"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19447",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1210 ELMWOOD AVE",
@@ -41410,7 +41616,9 @@
       "lon": -83.0540712552,
       "number": "H-23-104",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19446"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19446",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1620 E BROAD ST",
@@ -41463,7 +41671,7 @@
       "cv": 7
     },
     {
-      "address": "4131 WORTH AVE",
+      "address": "1060 EDGEHILL RD",
       "date": "2023-07-25",
       "details": true,
       "entity_id": 19445,
@@ -41472,7 +41680,9 @@
       "lon": null,
       "number": "H-23-103",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19445"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19445",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1056 EDGEHILL RD",
@@ -41484,7 +41694,9 @@
       "lon": -83.029338517722,
       "number": "H-23-102",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19444"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19444",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1131 W FIRST AVE",
@@ -41510,7 +41722,9 @@
       "lon": -83.03741023638,
       "number": "H-23-101",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19443"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19443",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1279 MULFORD RD",
@@ -41536,7 +41750,9 @@
       "lon": -83.026899944239,
       "number": "E-23-103",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18884"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18884",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1401 HAINES AVE",
@@ -41548,7 +41764,9 @@
       "lon": -83.042642975661,
       "number": "E-23-102",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18883"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18883",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1297 ELMWOOD AVE",
@@ -41630,7 +41848,9 @@
       "lon": -83.027022301614,
       "number": "E-23-101",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18882"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18882",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1305 W 1ST AVE",
@@ -41670,7 +41890,9 @@
       "lon": null,
       "number": "E-23-100",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18881"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18881",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "820-824 OXLEY RD",
@@ -43380,7 +43602,9 @@
       "lon": -83.026899982816,
       "number": "H-23-48",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19469"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19469",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1734 W FIRST AV",
@@ -43392,7 +43616,9 @@
       "lon": -83.051448991633,
       "number": "H-23-47",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19468"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19468",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "955 Yard Street",
@@ -43416,7 +43642,9 @@
       "lon": -83.057144953853,
       "number": "H-23-46",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19467"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19467",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1838 W FIRST AVE",
@@ -43428,7 +43656,9 @@
       "lon": -83.054283111402,
       "number": "H-23-45",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19466"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19466",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "3300 RIVERSIDE DR",
@@ -43534,7 +43764,9 @@
       "lon": -83.056753496287,
       "number": "H-23-44",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19465"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19465",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1100 WILLARD AVE",
@@ -43546,7 +43778,9 @@
       "lon": -83.038725599338,
       "number": "H-23-43",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19464"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19464",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "987 Grandview Avenue",
@@ -43634,7 +43868,9 @@
       "lon": null,
       "number": "H-23-42",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19463"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19463",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "3777 PURDEY CT",
@@ -43646,7 +43882,9 @@
       "lon": null,
       "number": "H-23-41",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19462"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19462",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "937 PULLMAN PL",
@@ -43672,7 +43910,9 @@
       "lon": null,
       "number": "H-23-40",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19459"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19459",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1474 HAINES AV",
@@ -43710,7 +43950,9 @@
       "lon": -83.055393221351,
       "number": "H-23-39",
       "type": "HVAC Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/19458"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/19458",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1256 ASHLAND AVE",
@@ -43722,7 +43964,9 @@
       "lon": -83.050308757041,
       "number": "E-23-40",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18891"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18891",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1256 ASHLAND AVE",
@@ -43734,7 +43978,9 @@
       "lon": -83.050308757041,
       "number": "E-23-39",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18890"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18890",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1019-1051 W GOODALE BL",
@@ -43880,7 +44126,9 @@
       "lon": null,
       "number": "E-23-38",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18889"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18889",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "1237 WESTWOOD AVE",
@@ -43934,7 +44182,9 @@
       "lon": -83.039999402704,
       "number": "E-23-37",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18888"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18888",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "5222 OLENTANGY RIVER RD",
@@ -43988,7 +44238,9 @@
       "lon": -83.053182449511,
       "number": "E-23-36",
       "type": "Electrical Permit",
-      "url": "https://grandviewheightsoh.portal.opengov.com/records/18886"
+      "url": "https://grandviewheightsoh.portal.opengov.com/records/18886",
+      "contractors": [],
+      "cv": 7
     },
     {
       "address": "795 Yard Street",
