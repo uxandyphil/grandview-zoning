@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:36:29.145Z",
+  "updated": "2026-11-28T16:20:27.211Z",
   "city": "Upper Arlington",
   "record_numbers": [
     {
@@ -13,11 +13,8 @@
   "search_note": {
     "first": "failed (HTTP 403), then ok",
     "borrowed": true,
-    "26 newest": 0,
     "26 found": 0,
-    "25 newest": 0,
-    "25 found": 0,
-    "searches": 48,
+    "searches": 0,
     "refused": null,
     "api": "api-east.viewpointcloud.com/v2/upperarlingtonoh"
   },
@@ -30,12 +27,17 @@
     },
     {
       "section": "Contractor Information",
-      "label": "Company Name",
+      "label": "Contractor Name",
       "filled": true
     },
     {
       "section": "Contractor Information",
-      "label": "Job Contact Name",
+      "label": "Contractor Phone Number",
+      "filled": true
+    },
+    {
+      "section": "Contractor Information",
+      "label": "Contractor Email",
       "filled": true
     },
     {
@@ -45,37 +47,22 @@
     },
     {
       "section": "Project Information",
-      "label": "Scope",
-      "filled": true
-    },
-    {
-      "section": "Project Information",
       "label": "Value of Work",
       "filled": true
     },
     {
       "section": "Project Information",
-      "label": "Square Footage",
-      "filled": true
-    },
-    {
-      "section": "Project Information",
-      "label": "Use Group",
+      "label": "Square Footage of Improved Area",
       "filled": true
     },
     {
       "section": "Project Information",
       "label": "Project Description",
       "filled": true
-    },
-    {
-      "section": "Project Information",
-      "label": "Permit Checklist",
-      "filled": true
     }
   ],
   "record_forms": {
-    "Building Permit": [
+    "Electrical Permit": [
       {
         "section": "",
         "label": "Name",
@@ -83,12 +70,17 @@
       },
       {
         "section": "Contractor Information",
-        "label": "Company Name",
+        "label": "Contractor Name",
         "filled": true
       },
       {
         "section": "Contractor Information",
-        "label": "Job Contact Name",
+        "label": "Contractor Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Email",
         "filled": true
       },
       {
@@ -98,226 +90,17 @@
       },
       {
         "section": "Project Information",
-        "label": "Scope",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
         "label": "Value of Work",
         "filled": true
       },
       {
         "section": "Project Information",
-        "label": "Square Footage",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Use Group",
+        "label": "Square Footage of Improved Area",
         "filled": true
       },
       {
         "section": "Project Information",
         "label": "Project Description",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Permit Checklist",
-        "filled": true
-      }
-    ],
-    "Resident Activity Guide Opt-Out": [
-      {
-        "section": "",
-        "label": "Title",
-        "filled": false
-      },
-      {
-        "section": "",
-        "label": "Description",
-        "filled": false
-      }
-    ],
-    "Right Of Way Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Start Date",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Are you cutting or replacing a portion of the street as part of this project?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Will you need to block a street or provide traffic control for more than two hou",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Will a steel plate be needed?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Will traffic lanes be impacted within 300-feet of a signalized intersection?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Site Location",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Underground Work Type",
-        "filled": true
-      }
-    ],
-    "Property or Zoning Complaint": [
-      {
-        "section": "",
-        "label": "Complaint Type",
-        "filled": true
-      }
-    ],
-    "Informal BZAP Review": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Work Session Review Date",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Nature of the Request",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Potential Variances",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Questions for the Board to answer",
-        "filled": true
-      }
-    ],
-    "Fence Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Company Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contact Name",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Contracted Price of Work",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Fence Location",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Lineal Feet",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Fence Material",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Fence Height (in feet)",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Is the finished side facing out?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Will this Fence enclose a Swimming Pool?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Is the fence located in front of the house?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Confirm the Proposed Fence will not obstruct a Manhole",
-        "filled": true
-      }
-    ],
-    "Variance Application": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Variance Information",
-        "label": "Acknowledgement: I or a representative will be present at the BZAP hearing.",
-        "filled": true
-      }
-    ],
-    "Demolition Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Type of Structure",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Demolition Option",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Projected Start Date",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Is this a Contributing Historic Structure?",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Demolition Company Name",
         "filled": true
       }
     ],
@@ -363,6 +146,13 @@
         "filled": true
       }
     ],
+    "Property or Zoning Complaint": [
+      {
+        "section": "",
+        "label": "Complaint Type",
+        "filled": true
+      }
+    ],
     "HVAC Permit": [
       {
         "section": "",
@@ -387,80 +177,6 @@
       {
         "section": "Project Information",
         "label": "Value of Work",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Project Description",
-        "filled": true
-      }
-    ],
-    "Gas Line Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor Name",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Type",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Value of Work",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Number of Gas Stops",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Project Description",
-        "filled": true
-      }
-    ],
-    "Electrical Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor Phone Number",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor Email",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Type",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Value of Work",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Square Footage of Improved Area",
         "filled": true
       },
       {
@@ -501,39 +217,7 @@
         "filled": true
       }
     ],
-    "Street Tree Work Permit": [
-      {
-        "section": "",
-        "label": "Name",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Name of Arborist or Contractor",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor E-Mail Address",
-        "filled": true
-      },
-      {
-        "section": "Contractor Information",
-        "label": "Contractor Phone Number",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Type of Work",
-        "filled": true
-      },
-      {
-        "section": "Project Information",
-        "label": "Location of Tree(s)",
-        "filled": true
-      }
-    ],
-    "Sewer Permit": [
+    "Building Permit": [
       {
         "section": "",
         "label": "Name",
@@ -545,33 +229,38 @@
         "filled": true
       },
       {
-        "section": "Permit Information",
-        "label": "Type of Project",
+        "section": "Contractor Information",
+        "label": "Job Contact Name",
         "filled": true
       },
       {
-        "section": "Permit Information",
+        "section": "Project Information",
+        "label": "Type",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Scope",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
         "label": "Value of Work",
         "filled": true
       },
       {
-        "section": "Permit Information",
+        "section": "Project Information",
+        "label": "Square Footage",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
         "label": "Project Description",
         "filled": true
       },
       {
-        "section": "Permit Information",
-        "label": "Is this a Sewer Repair, Tap or Disconnect?",
-        "filled": true
-      },
-      {
-        "section": "Permit Information",
-        "label": "Is this for a new or replacement structure on an existing lot?",
-        "filled": true
-      },
-      {
-        "section": "Permit Information",
-        "label": "Is the water tap for this existing building being increased in size?",
+        "section": "Project Information",
+        "label": "Permit Checklist",
         "filled": true
       }
     ],
@@ -637,323 +326,301 @@
         "filled": true
       }
     ],
-    "Outdoor Pool Group Admission": [
+    "Fence Permit": [
       {
         "section": "",
         "label": "Name",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Groups consist of 20-75 guests. Groups that exceed 75 patrons would need to rese",
+        "section": "Contractor Information",
+        "label": "Company Name",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Groups must be pre-registered and approved at least 2 weeks prior to the intende",
+        "section": "Contractor Information",
+        "label": "Contact Name",
         "filled": true
       },
       {
-        "section": "",
-        "label": "City of Upper Arlington pool passholders are admitted at no additional charge. E",
+        "section": "Project Information",
+        "label": "Contracted Price of Work",
         "filled": true
       },
       {
-        "section": "",
-        "label": "The City of Upper Arlington reserves the right to deny access to any group that ",
+        "section": "Project Information",
+        "label": "Fence Location",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Children who are not independent swimmers or able to swim independently are requ",
+        "section": "Project Information",
+        "label": "Lineal Feet",
         "filled": true
       },
       {
-        "section": "",
-        "label": "",
+        "section": "Project Information",
+        "label": "Fence Material",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Name",
+        "section": "Project Information",
+        "label": "Fence Height (in feet)",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Title",
+        "section": "Project Information",
+        "label": "Is the finished side facing out?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Group/Facility",
+        "section": "Project Information",
+        "label": "Will this Fence enclose a Swimming Pool?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Phone",
+        "section": "Project Information",
+        "label": "Is the fence located in front of the house?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Digital Signature",
+        "section": "Project Information",
+        "label": "Confirm the Proposed Fence will not obstruct a Manhole",
         "filled": true
       }
     ],
-    "Special Event Permit": [
+    "Right Of Way Permit": [
       {
         "section": "",
         "label": "Name",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Name of Event",
+        "section": "Project Information",
+        "label": "Start Date",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Date of Event",
+        "section": "Project Information",
+        "label": "Are you cutting or replacing a portion of the street as part of this project?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Location of Event",
+        "section": "Project Information",
+        "label": "Will you need to block a street or provide traffic control for more than two hou",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Park Name",
+        "section": "Project Information",
+        "label": "Will a steel plate be needed?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Specific location within the Park",
+        "section": "Project Information",
+        "label": "Will traffic lanes be impacted within 300-feet of a signalized intersection?",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Time of Event",
+        "section": "Project Information",
+        "label": "Site Location",
         "filled": true
       },
       {
-        "section": "",
-        "label": "Setup Date",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Setup Time Range",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Teardown Date",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Teardown Time Range",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Event Description",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Anticipated Attendance",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Previous Year Attendance",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you charge admission or participation fees?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Security & first aid procedures",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you have an on-site provider of primary first aid?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you request on-site Upper Arlington Emergency Medical Service?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you request Upper Arlington Police for event security or parking?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Please describe your traffic, parking and overflow plan",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you request that any street(s) be closed?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will promotional signage be placed on-site prior to the event?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Describe your clean-up plans both during and after the event",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you have a dumpster delivered to the event?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you provide portable toilets at the event?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you use electricity?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you use tents?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will other temporary structures be used (bleachers, stages, etc.)?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will any temporary amusement devices be used (inflatables, etc.)?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will you have music?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Will food be sold at your event?",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "If yes, please describe",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Applicants Signature:",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Date:",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Applicants Signature",
-        "filled": true
-      },
-      {
-        "section": "",
-        "label": "Date",
+        "section": "Project Information",
+        "label": "Underground Work Type",
         "filled": true
       }
     ],
-    "Address Request": [
+    "Sewer Permit": [
       {
         "section": "",
         "label": "Name",
         "filled": true
       },
       {
-        "section": "Request Information",
-        "label": "Reason for the Request",
+        "section": "Contractor Information",
+        "label": "Company Name",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Type of Project",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Project Description",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Is this a Sewer Repair, Tap or Disconnect?",
+        "filled": true
+      },
+      {
+        "section": "Permit Information",
+        "label": "Is this for a new or replacement structure on an existing lot?",
         "filled": true
       }
     ],
-    "Block Party Permit": [
+    "Commercial Fire Permits": [
       {
         "section": "",
         "label": "Name",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "Date of Block Party",
+        "section": "General Information",
+        "label": "Contractor",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "Name of Street to Barricade",
+        "section": "General Information",
+        "label": "Contractor Email",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "From (Name of Street)",
+        "section": "General Information",
+        "label": "Address",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "To (Name of Street)",
+        "section": "General Information",
+        "label": "City, State",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "Start Time",
+        "section": "General Information",
+        "label": "Contractor Phone",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "End Time",
+        "section": "General Information",
+        "label": "Value of Work",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "Contact Phone Number",
+        "section": "General Information",
+        "label": "State Certification Number",
         "filled": true
       },
       {
-        "section": "Event Information",
-        "label": "Address Where Barricades Should be Delivered",
+        "section": "General Information",
+        "label": "Type of Fire Safety System?",
+        "filled": true
+      },
+      {
+        "section": "General Information",
+        "label": "Building Use Group Classification",
+        "filled": true
+      },
+      {
+        "section": "General Information",
+        "label": "Type of Fire Suppression System",
+        "filled": true
+      },
+      {
+        "section": "General Information",
+        "label": "System Design Standard",
+        "filled": true
+      }
+    ],
+    "Street Tree Work Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Name of Arborist or Contractor",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor E-Mail Address",
+        "filled": true
+      },
+      {
+        "section": "Contractor Information",
+        "label": "Contractor Phone Number",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Type of Work",
+        "filled": true
+      },
+      {
+        "section": "Project Information",
+        "label": "Location of Tree(s)",
+        "filled": true
+      }
+    ],
+    "Sign Permit": [
+      {
+        "section": "",
+        "label": "Name",
+        "filled": true
+      },
+      {
+        "section": "Installer Information",
+        "label": "Contractor Name",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Business/Organization Name",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Value of Work",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Sign Description",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Type of Sign",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Sign Square Footage",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Sign Location",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Is the Sign Illuminated?",
+        "filled": true
+      },
+      {
+        "section": "Sign Information",
+        "label": "Standards Used",
+        "filled": true
+      },
+      {
+        "section": "Illumination Information",
+        "label": "Type of Illumination",
         "filled": true
       }
     ]
   },
   "record_shapes": null,
-  "record_status": {
-    "{id}": 500,
-    "conditions_maps": 500,
-    "form_field_entries": "Failed to fetch",
-    "form_fields": "Failed to fetch",
-    "form_sections": "Failed to fetch",
-    "docs": "Failed to fetch",
-    "multi_entry_item_entries": "Failed to fetch",
-    "multi_entry_items": "Failed to fetch",
-    "locations": "Failed to fetch",
-    "record_attachments": "Failed to fetch"
-  },
+  "record_status": null,
   "record_apis": [],
   "permits": [
     {
@@ -2093,84 +1760,100 @@
       "type": "Electrical Permit",
       "entity_id": "201887852",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887852",
-      "address": null,
+      "address": "1760 ARLINGTON AVE",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1316",
       "type": "Electrical Permit",
       "entity_id": "201887851",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887851",
-      "address": null,
+      "address": "2690 WOODSTOCK RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1315",
       "type": "Plumbing Permit",
       "entity_id": "201887849",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887849",
-      "address": null,
+      "address": "2981 WELSFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "THE ECO PLUMBERS"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1313",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887847",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887847",
-      "address": null,
+      "address": "26-1313 Location 2485 ANDOVER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1312",
       "type": "HVAC Permit",
       "entity_id": "201887845",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887845",
-      "address": null,
+      "address": "1960 RIDGEVIEW RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1310",
       "type": "Electrical Permit",
       "entity_id": "201887843",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887843",
-      "address": null,
+      "address": "1540 MCCOY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1311",
       "type": "Certificate of Zoning Compliance",
       "entity_id": "201887828",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887828",
-      "address": null,
+      "address": "4430 NORWELL DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1288",
@@ -2189,60 +1872,78 @@
       "type": "HVAC Permit",
       "entity_id": "201887809",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887809",
-      "address": null,
+      "address": "2055 WICKFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "West Jefferson Plumbing and Heating"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1285",
       "type": "Building Permit",
       "entity_id": "201887807",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887807",
-      "address": null,
+      "address": "2532 WELSFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Groundworks Ohio, LLC dba Ohio Basement Authority"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1284",
       "type": "Plumbing Permit",
       "entity_id": "201887805",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887805",
-      "address": null,
+      "address": "2490 WICKLIFFE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "MJ BAUMANN CO"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1282",
       "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
       "entity_id": "201887802",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887802",
-      "address": null,
+      "address": "2975 HALSTEAD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Busy Bee pavement Care"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1249",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887749",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887749",
-      "address": null,
+      "address": "26-1249 Location 2158 SANDSTON RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1271",
@@ -2254,595 +1955,686 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Axis Construction Services LLC"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1224",
       "type": "Electrical Permit",
       "entity_id": "201887710",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887710",
-      "address": null,
+      "address": "3251 AINWICK RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1187",
       "type": "Plumbing Permit",
       "entity_id": "201887659",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887659",
-      "address": null,
+      "address": "3701 KENNYBROOK LANE",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Plageman Plumbing/JTR Plumbing"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1180",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887646",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887646",
-      "address": null,
+      "address": "26-1180 Location 4315 SHELBOURNE LN",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-1171",
       "type": "Plumbing Permit",
       "entity_id": "201887633",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887633",
-      "address": null,
+      "address": "1541 FISHINGER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Roto Rooter Services Company"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1166",
       "type": "Fence Permit",
       "entity_id": "201887620",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887620",
-      "address": null,
+      "address": "2310 DORSET RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Lannis Fence",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1157",
       "type": "Curb, Driveway, Driveway Apron and/or Sidewalk Permit",
       "entity_id": "201887606",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887606",
-      "address": null,
+      "address": "2080 STANFORD ROAD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Buckeye Poured Walls"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1146",
       "type": "Fence Permit",
       "entity_id": "201887583",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887583",
-      "address": null,
+      "address": "2493 MCCOY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-1113",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887543",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887543",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-1101",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887530",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887530",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "R e Connors Construction",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1138",
       "type": "Building Permit",
       "entity_id": "201887507",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887507",
-      "address": null,
+      "address": "1349 W LANE AVE",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Integrated Construction Group"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1085",
       "type": "Plumbing Permit",
       "entity_id": "201887503",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887503",
-      "address": null,
+      "address": "2045 WICKFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "The Eco Plumbers"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1081",
       "type": "Fence Permit",
       "entity_id": "201887493",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887493",
-      "address": null,
+      "address": "2579 MIDDLESEX RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-1068",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887466",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887466",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Expert Fence LLC",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1059",
       "type": "HVAC Permit",
       "entity_id": "201887453",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887453",
-      "address": null,
+      "address": "1760 BEDFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-1043",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887413",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887413",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Enrique Carrion"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1033",
       "type": "Fence Permit",
       "entity_id": "201887400",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887400",
-      "address": null,
+      "address": "1736 BERKSHIRE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Mae Fence Company",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-1013",
       "type": "Plumbing Permit",
       "entity_id": "201887376",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887376",
-      "address": null,
+      "address": "1276 FRIAR LN",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "PJ'S PLUMBING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-993",
       "type": "Electrical Permit",
       "entity_id": "201887349",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887349",
-      "address": null,
+      "address": "1276 FRIAR LN",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-978",
       "type": "Fence Permit",
       "entity_id": "201887336",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887336",
-      "address": null,
+      "address": "3161 HERRICK RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Expert Fence LLC",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-983",
       "type": "Plumbing Permit",
       "entity_id": "201887323",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887323",
-      "address": null,
+      "address": "1824 BERKSHIRE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "MARK CANTRELL PLUMBING LLC"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-959",
       "type": "Plumbing Permit",
       "entity_id": "201887309",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887309",
-      "address": null,
+      "address": "2110 HAVILAND RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-929",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887260",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887260",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Staats Plumbing LLC"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-928",
       "type": "Sewer Permit",
       "entity_id": "201887259",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887259",
-      "address": null,
+      "address": "2364 EDINGTON RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Eagle Specialty Remodeling"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-911",
       "type": "Plumbing Permit",
       "entity_id": "201887233",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887233",
-      "address": null,
+      "address": "3910 PATRICIA DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "JACK L WOODS PLUMBING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-860",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887170",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887170",
-      "address": null,
+      "address": "26-860 Location 2460 NORTHWEST BLVD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-859",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887169",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887169",
-      "address": null,
+      "address": "26-859 Location 1761 W LANE",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-847",
       "type": "Plumbing Permit",
       "entity_id": "201887156",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887156",
-      "address": null,
+      "address": "2840 DONCASTER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Drain Master"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-838",
       "type": "Fence Permit",
       "entity_id": "201887143",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887143",
-      "address": null,
+      "address": "3945 OVERDALE DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Central Ohio Fence LLC",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-831",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887130",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887130",
-      "address": null,
+      "address": "26-831 Location 2574 NORTHWEST BLVD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-830",
       "type": "Electrical Permit",
       "entity_id": "201887129",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887129",
-      "address": null,
+      "address": "2374 BRIXTON RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-824",
-      "type": "Right Of Way Permit",
-      "entity_id": "201887116",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887116",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-771",
       "type": "Electrical Permit",
       "entity_id": "201887040",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887040",
-      "address": null,
+      "address": "3675 SUNSET DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "EFFICIENT ELECTRIC CORP"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-769",
       "type": "Property or Zoning Complaint",
       "entity_id": "201887039",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887039",
-      "address": null,
+      "address": "26-769 Location 1776 GUILFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-757",
       "type": "Commercial Fire Permits",
       "entity_id": "201887026",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887026",
-      "address": null,
+      "address": "1991 RIVERSIDE DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Elite Fire Services"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-778",
       "type": "Building Permit",
       "entity_id": "201887024",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887024",
-      "address": null,
+      "address": "1661 OLD HENDERSON RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Buckeye Contracting"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-745",
       "type": "Electrical Permit",
       "entity_id": "201887013",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887013",
-      "address": null,
+      "address": "2308 SHREWSBURY RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-797",
       "type": "Electrical Permit",
       "entity_id": "201887000",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201887000",
-      "address": null,
+      "address": "2372 W LANE AVE",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Harris Electrical Services Inc"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-731",
       "type": "Building Permit",
       "entity_id": "201886993",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886993",
-      "address": null,
+      "address": "1641 ESSEX RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "The Cleary Company"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-722",
       "type": "Fence Permit",
       "entity_id": "201886980",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886980",
-      "address": null,
+      "address": "2490 MIDDLESEX RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Expert Fence LLC",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-704",
       "type": "Street Tree Work Permit",
       "entity_id": "201886953",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886953",
-      "address": null,
+      "address": "1904 GUILFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Evan Floyd Watson"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-695",
       "type": "HVAC Permit",
       "entity_id": "201886940",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886940",
-      "address": null,
+      "address": "4103 CLAIRMONT RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "The Eco Plumbers The Eco Plumbers"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-694",
       "type": "Fence Permit",
       "entity_id": "201886939",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886939",
-      "address": null,
+      "address": "1716 DOONE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Destiny Pools & Hardscapes, LLC",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-679",
       "type": "HVAC Permit",
       "entity_id": "201886914",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886914",
-      "address": null,
+      "address": "2040 UPPER CHELSEA RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-678",
       "type": "HVAC Permit",
       "entity_id": "201886912",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886912",
-      "address": null,
+      "address": "2516 WELSFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-676",
       "type": "HVAC Permit",
       "entity_id": "201886911",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886911",
-      "address": null,
+      "address": "2018 INCHCLIFF RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Columbus Worthington Air"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-674",
       "type": "Fence Permit",
       "entity_id": "201886906",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886906",
-      "address": null,
+      "address": "1811 HOVE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Arrow Fence of Ohio",
+        "Documents"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-673",
       "type": "Plumbing Permit",
       "entity_id": "201886903",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886903",
-      "address": null,
+      "address": "4540 TETFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "DEPENDABLE PLUMBING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-649",
       "type": "Building Permit",
       "entity_id": "201886868",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886868",
-      "address": null,
+      "address": "2041 HYTHE RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Groundworks Ohio, LLC dba Ohio Basement Authority"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-648",
       "type": "Plumbing Permit",
       "entity_id": "201886867",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886867",
-      "address": null,
+      "address": "2040 UPPER CHELSEA RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "PJ'S PLUMBING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-646",
@@ -2857,196 +2649,177 @@
       "details": false
     },
     {
-      "number": "Record 26-645",
-      "type": "Right Of Way Permit",
-      "entity_id": "201886858",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886858",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
       "number": "Record 26-643",
       "type": "Plumbing Permit",
       "entity_id": "201886856",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886856",
-      "address": null,
+      "address": "4580 SHIRES CT",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-642",
-      "type": "Right Of Way Permit",
-      "entity_id": "201886855",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886855",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-641",
-      "type": "Right Of Way Permit",
-      "entity_id": "201886854",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886854",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "ATLAS BUTLER HEATING & COOLING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-640",
       "type": "Sign Permit",
       "entity_id": "201886852",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886852",
-      "address": null,
+      "address": "2501 NORTH STAR RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Limelight Graphic Solutions Inc dba FASTSIGNS of Dublin",
+        "Ohio Funeral Directors Association"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-638",
       "type": "HVAC Permit",
       "entity_id": "201886850",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886850",
-      "address": null,
+      "address": "2744 CHATEAU CIR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-637",
-      "type": "Right Of Way Permit",
-      "entity_id": "201886849",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886849",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Alayna Nutter"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-626",
       "type": "Property or Zoning Complaint",
       "entity_id": "201886836",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886836",
-      "address": null,
+      "address": "26-626 Location 2207 ZOLLINGER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-616",
       "type": "HVAC Permit",
       "entity_id": "201886823",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886823",
-      "address": null,
+      "address": "1818 BEDFORD RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "West Jefferson Plumbing and Heating"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-605",
       "type": "Plumbing Permit",
       "entity_id": "201886809",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886809",
-      "address": null,
+      "address": "4324 LANGPORT RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "DESIGN PLUMBING"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-540",
       "type": "Plumbing Permit",
       "entity_id": "201886720",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886720",
-      "address": null,
+      "address": "3506 LA ROCHELLE DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "THE ECO PLUMBERS"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-539",
       "type": "Building Permit",
       "entity_id": "201886719",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886719",
-      "address": null,
+      "address": "2164 TREMONT RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "J S Brown Co., Inc."
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-515",
       "type": "Sewer Permit",
       "entity_id": "201886683",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886683",
-      "address": null,
+      "address": "2143 WESLEYAN DR",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
-    },
-    {
-      "number": "Record 26-505",
-      "type": "Right Of Way Permit",
-      "entity_id": "201886664",
-      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886664",
-      "address": null,
-      "date": null,
-      "lat": null,
-      "lon": null,
-      "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "Quality Drain Solutions"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-479",
       "type": "Property or Zoning Complaint",
       "entity_id": "201886630",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886630",
-      "address": null,
+      "address": "26-479 Location 1934 MILDEN RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [],
+      "cv": 7
     },
     {
       "number": "Record 26-478",
       "type": "Electrical Permit",
       "entity_id": "201886629",
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201886629",
-      "address": null,
+      "address": "1604 ZOLLINGER RD",
       "date": null,
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
-      "details": false
+      "details": true,
+      "contractors": [
+        "The Eco Plumbers The Eco Plumbers"
+      ],
+      "cv": 7
     },
     {
       "number": "Record 26-452",
@@ -5753,6 +5526,160 @@
       "url": "https://upperarlingtonoh.portal.opengov.com/records/201888030",
       "address": "1561 GUILFORD RD",
       "date": "2026-07-03",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-929",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887260",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887260",
+      "address": "4618 BURBANK DR",
+      "date": "2026-04-17",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1113",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887543",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887543",
+      "address": "2119 HAVERFORD RD",
+      "date": "2026-03-31",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1101",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887530",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887530",
+      "address": "2225 HADLEIGH RD",
+      "date": "2026-03-31",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1068",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887466",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887466",
+      "address": "2561 BRIXTON RD",
+      "date": "2026-03-30",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-1043",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887413",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887413",
+      "address": "2985 NORTHWEST BLVD",
+      "date": "2026-03-26",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-824",
+      "type": "Right Of Way Permit",
+      "entity_id": "201887116",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201887116",
+      "address": "2545 SHERWIN RD",
+      "date": "2026-03-13",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-642",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886855",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886855",
+      "address": "2565 EASTCLEFT DR",
+      "date": "2026-03-11",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-641",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886854",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886854",
+      "address": "2410 WICKLIFFE RD",
+      "date": "2026-03-11",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-645",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886858",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886858",
+      "address": "1724 CHURCHVIEW LN",
+      "date": "2026-03-02",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-637",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886849",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886849",
+      "address": "4485 SUSSEX DR",
+      "date": "2026-03-02",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-11-28T15:26:49+00:00",
+      "details": true,
+      "contractors": [],
+      "cv": 7
+    },
+    {
+      "number": "Record 26-505",
+      "type": "Right Of Way Permit",
+      "entity_id": "201886664",
+      "url": "https://upperarlingtonoh.portal.opengov.com/records/201886664",
+      "address": "2840 DONCASTER RD",
+      "date": "2026-02-12",
       "lat": null,
       "lon": null,
       "first_seen": "2026-11-28T15:26:49+00:00",
