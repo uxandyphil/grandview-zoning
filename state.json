@@ -243,7 +243,8 @@
     28449660,
     28449644,
     28448021,
-    28450365
+    28450365,
+    28452051
   ],
   "court_version": 2,
   "geocache": {
@@ -12852,7 +12853,7 @@
     "WYANDOTTE RD, Grandview Heights, OH 43212": null,
     "YARD ST, Grandview Heights, OH 43212": null
   },
-  "recorder_through": "2026-11-29",
+  "recorder_through": "2026-11-30",
   "recorder_version": 2,
   "seen": {
     "Board of Zoning Appeals": [
@@ -12985,7 +12986,8 @@
       "13786",
       "13792",
       "13804",
-      "13807"
+      "13807",
+      "13859"
     ]
   },
   "sheriff_weeks_done": [
