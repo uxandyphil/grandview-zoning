@@ -12855,7 +12855,7 @@
     "WYANDOTTE RD, Grandview Heights, OH 43212": null,
     "YARD ST, Grandview Heights, OH 43212": null
   },
-  "recorder_through": "2026-12-02",
+  "recorder_through": "2026-12-03",
   "recorder_version": 2,
   "seen": {
     "Board of Zoning Appeals": [
@@ -12989,7 +12989,8 @@
       "13792",
       "13804",
       "13807",
-      "13859"
+      "13859",
+      "13863"
     ]
   },
   "sheriff_weeks_done": [

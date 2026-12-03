@@ -1,16 +1,6 @@
 {
  "meetings": [
   {
-   "id": "cal-3241",
-   "name": "Special Council Meeting*",
-   "date": "2026-12-14",
-   "time": "07:00 PM",
-   "url": "https://www.grandviewheights.gov/Calendar.aspx?EID=3241",
-   "items": [],
-   "counts": {},
-   "has_agenda": false
-  },
-  {
    "id": "cal-3240",
    "name": "Regular Council Meeting",
    "date": "2026-12-07",
@@ -1781,5 +1771,5 @@
    "parse": 2
   }
  ],
- "updated": "2026-12-02T08:26:04+00:00"
+ "updated": "2026-12-03T13:04:27+00:00"
 }
