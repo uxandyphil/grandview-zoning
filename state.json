@@ -246,7 +246,11 @@
     28450365,
     28452051,
     28456253,
-    28455864
+    28455864,
+    28465035,
+    28463460,
+    28462744,
+    28461698
   ],
   "court_version": 2,
   "geocache": {
@@ -729,6 +733,10 @@
       -83.045153626631
     ],
     "1046 GRANDVIEW AVE, Grandview Heights, OH 43212": [
+      39.979024125455,
+      -83.045153626631
+    ],
+    "1046 Grandview Ave, Grandview Heights, OH 43212": [
       39.979024125455,
       -83.045153626631
     ],
@@ -12855,7 +12863,7 @@
     "WYANDOTTE RD, Grandview Heights, OH 43212": null,
     "YARD ST, Grandview Heights, OH 43212": null
   },
-  "recorder_through": "2026-12-03",
+  "recorder_through": "2026-12-04",
   "recorder_version": 2,
   "seen": {
     "Board of Zoning Appeals": [
@@ -12990,7 +12998,8 @@
       "13804",
       "13807",
       "13859",
-      "13863"
+      "13863",
+      "13880"
     ]
   },
   "sheriff_weeks_done": [

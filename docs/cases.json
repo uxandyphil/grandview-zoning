@@ -1,6 +1,51 @@
 {
   "cases": [
     {
+      "address": "1294 Ashland Ave",
+      "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13880/BZA-Packet-2026-12-9",
+      "applicant": "Nicola Marchi",
+      "board": "Board of Zoning Appeals",
+      "case_no": "21-2026",
+      "description": "Applicant: Nicola Marchi Owner: Emily Huang & David Weirich Zoning District: RS-2 (Residential Single) a - The applicant is requesting a variance from Grandview Heights Zoning Code Section 1153.02(c) to increase the height of an accessory building from 15 feet to 21 feet and 3 inches b - The Applicant is requesting review and approval under Grandview Heights Planning and Zoning Code Section 1155.07 Aesthetic Review for a new detached garage",
+      "district": "RS-2 (Residential Single)",
+      "documents": [],
+      "first_seen": "2026-12-04T19:34:05+00:00",
+      "id": "2026-12-09|1294 ashland ave",
+      "lat": 39.983703568178,
+      "lon": -83.050260094969,
+      "meeting_date": "2026-12-09",
+      "order": 1,
+      "owner": "Emily Huang & David Weirich",
+      "parcel": "030-001495-00",
+      "requests": [
+        "The applicant is requesting a variance from Grandview Heights Zoning Code Section 1153.02(c) to increase the height of an accessory building from 15 feet to 21 feet and 3 inches",
+        "The Applicant is requesting review and approval under Grandview Heights Planning and Zoning Code Section 1155.07 Aesthetic Review for a new detached garage"
+      ],
+      "section": "Old business"
+    },
+    {
+      "address": "1046 Grandview Ave",
+      "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13880/BZA-Packet-2026-12-9",
+      "applicant": "John C Rozmus Jr",
+      "board": "Board of Zoning Appeals",
+      "case_no": "25-2026",
+      "description": "Applicant: John C Rozmus Jr Owner: John C Rozmus Jr Zoning District: RS-2 (Residential Single) a - The Applicant is requesting an appeal from the Ohio Building Code (2019 Residential Code of Ohio) Sections 302.1 and Table 302.1(1) to allow exterior wall projections, openings, and penetrations of exterior walls less than 3 feet from a fire separation distance line for a covered deck",
+      "district": "RS-2 (Residential Single)",
+      "documents": [],
+      "first_seen": "2026-12-04T19:34:05+00:00",
+      "id": "2026-12-09|1046 grandview ave",
+      "lat": 39.979024125455,
+      "lon": -83.045153626631,
+      "meeting_date": "2026-12-09",
+      "order": 2,
+      "owner": "John C Rozmus Jr",
+      "parcel": "030-000879-00",
+      "requests": [
+        "The Applicant is requesting an appeal from the Ohio Building Code (2019 Residential Code of Ohio) Sections 302.1 and Table 302.1(1) to allow exterior wall projections, openings, and penetrations of exterior walls less than 3 feet from a fire separation distance line for a covered deck"
+      ],
+      "section": "New business"
+    },
+    {
       "address": "810 Grandview Ave",
       "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13804/PC-Packet-2026-11-18",
       "applicant": "810 Grandview LLC",
@@ -3643,5 +3688,5 @@
       "section": "New business"
     }
   ],
-  "updated": "2026-12-03T13:04:27+00:00"
+  "updated": "2026-12-04T19:34:05+00:00"
 }
