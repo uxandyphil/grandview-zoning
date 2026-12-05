@@ -1,14 +1,45 @@
 {
  "meetings": [
   {
-   "id": "cal-3240",
-   "name": "Regular Council Meeting",
+   "id": "adid-3824",
+   "name": "City Council",
    "date": "2026-12-07",
-   "time": "07:00 PM",
-   "url": "https://www.grandviewheights.gov/Calendar.aspx?EID=3240",
-   "items": [],
-   "counts": {},
-   "has_agenda": false
+   "time": "",
+   "url": "https://www.grandviewheights.gov/Archive.aspx?ADID=3824",
+   "title": "December 7, 2026 Regular Council Meeting Agenda",
+   "items": [
+    {
+     "number": "1.",
+     "title": "Ord. 2026-18: An Ordinance to approve supplemental appropriations for the City of Grandview Heights for the fiscal year ending December 31, 2026. 3rd reading. Previous readings 11/9/2026 and 11/23/2026",
+     "kind": "Ordinance"
+    },
+    {
+     "number": "2.",
+     "title": "Ord. 2026-19: An Ordinance authorizing the Mayor and Director of Finance to enter into an amendment to the Development and Incentive Agreement with Pluto Healthcare Staffing. 3rd reading. Previous readings 11/9/2026 and 11/23/2026",
+     "kind": "Ordinance"
+    },
+    {
+     "number": "3.",
+     "title": "Ord. 2026-20: An Ordinance to Amend Ordinance 2019-08 with Respect to a Community Reinvestment Area Agreement for the Grandview Crossing Development. 3rd reading Previous readings 11/9/2026 and 11/23/2026",
+     "kind": "Ordinance"
+    },
+    {
+     "number": "4.",
+     "title": "Ord. 2026-21: An Ordinance to Amend Ordinance 2019-09 with Respect to a Tax Increment Financing Program for the Grandview Crossing Development. 3rd reading. Previous readings 11/9/2026 and 11/23/2026",
+     "kind": "Ordinance"
+    },
+    {
+     "number": "1.",
+     "title": "Res. 35-2026: A Resolution to proclaim the City of Grandview Heights, Ohio City Council meetings for 2027",
+     "kind": "Resolution"
+    }
+   ],
+   "counts": {
+    "Ordinance": 4,
+    "Resolution": 1
+   },
+   "has_agenda": true,
+   "parse": 2
   },
   {
    "id": "adid-3823",
@@ -1771,5 +1802,5 @@
    "parse": 2
   }
  ],
- "updated": "2026-12-04T19:34:05+00:00"
+ "updated": "2026-12-05T19:02:03+00:00"
 }
