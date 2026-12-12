@@ -273,7 +273,9 @@
     28479715,
     28479667,
     28478794,
-    28478154
+    28478154,
+    28483311,
+    28483234
   ],
   "court_version": 2,
   "geocache": {
@@ -4422,6 +4424,10 @@
       39.982491385826,
       -83.050504170273
     ],
+    "1257 Grandview Ave, Grandview Heights, OH 43212": [
+      39.983648028617,
+      -83.044941408927
+    ],
     "1257 Grandview Avenue, Grandview Heights, OH 43212": [
       39.983648028617,
       -83.044941408927
@@ -5173,6 +5179,10 @@
     "1295 GLENN AVE, Grandview Heights, OH 43212": [
       39.982894551253,
       -83.054243546063
+    ],
+    "1295 Grandview Ave, Grandview Heights, OH 43212": [
+      39.984260996549,
+      -83.044893663343
     ],
     "1295 Grandview Avenue, Grandview Heights, OH 43212": [
       39.984260996549,
@@ -8730,6 +8740,10 @@
     "1576 CAMBRIDGE BLVD, Grandview Heights, OH 43212": [
       39.988841291872,
       -83.05762903309
+    ],
+    "1576 W First Ave, Grandview Heights, OH 43212": [
+      39.981997157497,
+      -83.047259641643
     ],
     "1576 WYANDOTTE RD, Grandview Heights, OH 43212": [
       39.988726655222,
@@ -12886,7 +12900,7 @@
     "WYANDOTTE RD, Grandview Heights, OH 43212": null,
     "YARD ST, Grandview Heights, OH 43212": null
   },
-  "recorder_through": "2026-12-11",
+  "recorder_through": "2026-12-12",
   "recorder_version": 2,
   "seen": {
     "Board of Zoning Appeals": [
@@ -13022,7 +13036,8 @@
       "13807",
       "13859",
       "13863",
-      "13880"
+      "13880",
+      "13894"
     ]
   },
   "sheriff_weeks_done": [
@@ -13136,6 +13151,7 @@
     "2026-10-23",
     "2026-10-30",
     "2026-11-06",
-    "2026-11-13"
+    "2026-11-13",
+    "2026-11-20"
   ]
 }

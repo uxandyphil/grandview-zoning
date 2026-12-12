@@ -1,6 +1,73 @@
 {
   "cases": [
     {
+      "address": "1576 W First Ave",
+      "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13894/PC-Packet-2026-12-16",
+      "applicant": "Mike Wilson (MaxStrength Fitness)",
+      "board": "Planning Commission",
+      "case_no": "17-2026",
+      "description": "Applicant: Mike Wilson (MaxStrength Fitness) Owner: First Grandview Investment LLC Zoning District: C-2 (Neighborhood Commercial) a - The Applicant is seeking Conditional Use approval per Grandview Heights Zoning Code Section 1141.04 for a portion of the building to be used for a fitness center b - The Applicant is seeking a variance from Grandview Heights Zoning Code Section 1167.01(d)(19) to permit signage on the building in excess of 100 square feet",
+      "district": "C-2 (Neighborhood Commercial)",
+      "documents": [],
+      "first_seen": "2026-12-12T03:56:09+00:00",
+      "id": "2026-12-16|1576 w 1st ave",
+      "lat": 39.981997157497,
+      "lon": -83.047259641643,
+      "meeting_date": "2026-12-16",
+      "order": 1,
+      "owner": "First Grandview Investment LLC",
+      "parcel": "030-000469-00",
+      "requests": [
+        "The Applicant is seeking Conditional Use approval per Grandview Heights Zoning Code Section 1141.04 for a portion of the building to be used for a fitness center",
+        "The Applicant is seeking a variance from Grandview Heights Zoning Code Section 1167.01(d)(19) to permit signage on the building in excess of 100 square feet"
+      ],
+      "section": "New business"
+    },
+    {
+      "address": "1295 Grandview Ave",
+      "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13894/PC-Packet-2026-12-16",
+      "applicant": "A&R Grandview, LLC",
+      "board": "Planning Commission",
+      "case_no": "19-2026",
+      "description": "Applicant: A&R Grandview, LLC Owner: Wagbros Company LTD Zoning District: C-2 a - The Applicant is seeking review and approval per Grandview Heights Zoning Code section 1151.07(j)(1)(B) to permit new signage in the Grandview Avenue Overlay District. 4. Consideration of the First & Grandview District Design Guidelines \u2022 Staff Presentation \u2022 Public Comment \u2022 Commissioner Discussion",
+      "district": "C-2",
+      "documents": [],
+      "first_seen": "2026-12-12T03:56:09+00:00",
+      "id": "2026-12-16|1295 grandview ave",
+      "lat": 39.984260996549,
+      "lon": -83.044893663343,
+      "meeting_date": "2026-12-16",
+      "order": 3,
+      "owner": "Wagbros Company LTD",
+      "parcel": "030-000560-00",
+      "requests": [
+        "The Applicant is seeking review and approval per Grandview Heights Zoning Code section 1151.07(j)(1)(B) to permit new signage in the Grandview Avenue Overlay District. 4. Consideration of the First & Grandview District Design Guidelines \u2022 Staff Presentation \u2022 Public Comment \u2022 Commissioner Discussion"
+      ],
+      "section": "New business"
+    },
+    {
+      "address": "1257 Grandview Ave",
+      "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13894/PC-Packet-2026-12-16",
+      "applicant": "Oliver Holtsberry (DaNite Sign Co.)",
+      "board": "Planning Commission",
+      "case_no": "18-2026",
+      "description": "Applicant: Oliver Holtsberry (DaNite Sign Co.) Owner: Wagbros Company LTD Zoning District: C-2 a - The Applicant is seeking review and approval per Grandview Heights Zoning Code section 1151.07(j)(1)(B) to permit new signage in the Grandview Avenue Overlay District",
+      "district": "C-2",
+      "documents": [],
+      "first_seen": "2026-12-12T03:56:09+00:00",
+      "id": "2026-12-16|1257 grandview ave",
+      "lat": 39.983648028617,
+      "lon": -83.044941408927,
+      "meeting_date": "2026-12-16",
+      "order": 2,
+      "owner": "Wagbros Company LTD",
+      "parcel": "030-000560-00",
+      "requests": [
+        "The Applicant is seeking review and approval per Grandview Heights Zoning Code section 1151.07(j)(1)(B) to permit new signage in the Grandview Avenue Overlay District"
+      ],
+      "section": "New business"
+    },
+    {
       "address": "1294 Ashland Ave",
       "agenda_url": "https://www.grandviewheights.gov/DocumentCenter/View/13880/BZA-Packet-2026-12-9",
       "applicant": "Nicola Marchi",
@@ -3688,5 +3755,5 @@
       "section": "New business"
     }
   ],
-  "updated": "2026-12-11T04:04:38+00:00"
+  "updated": "2026-12-12T03:56:09+00:00"
 }
