@@ -7,7 +7,7 @@
     "49": "Council Committees Agendas"
   },
   "county_permits": {
-    "folder": "2026-11-20 Appraisal",
+    "folder": "2026-12-15 Appraisal",
     "version": 17
   },
   "court_seen": [
@@ -277,7 +277,12 @@
     28483311,
     28483234,
     28487380,
-    28487120
+    28487120,
+    28491018,
+    28490802,
+    28489921,
+    28489424,
+    28489266
   ],
   "court_version": 2,
   "geocache": {
@@ -12902,7 +12907,7 @@
     "WYANDOTTE RD, Grandview Heights, OH 43212": null,
     "YARD ST, Grandview Heights, OH 43212": null
   },
-  "recorder_through": "2026-12-15",
+  "recorder_through": "2026-12-16",
   "recorder_version": 2,
   "seen": {
     "Board of Zoning Appeals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T17:51:45+00:00",
+ "updated": "2026-12-16T04:55:19+00:00",
  "tables": {
   "Build": {
    "columns": [
@@ -432,11 +432,11 @@
     {
      "PARCEL ID": "030-002564-00",
      "MAP ROUTING": "030-M080L-01300",
-     "PERMDT": "04/08/2021",
+     "PERMDT": "04/01/2022",
      "PERMITNUM": "",
      "PERMITTYPE": "",
      "AMOUNT": "",
-     "DESCRIPTION": "POSSIBLE N/C"
+     "DESCRIPTION": "IMPROVEMENTS"
     }
    ]
   },
@@ -845,6 +845,35 @@
    "Payment2023.xlsx",
    "Payment2024.xlsx",
    "Payment2025.xlsx",
+   "RentalContact.xlsx",
+   "Sa.xlsx",
+   "Tab-Delimited.zip",
+   "TaxDetail.xlsx",
+   "TaxDistribution.xlsx",
+   "Transfer010.xlsx",
+   "Transfer020-277.xlsx",
+   "Transfer410-610.xlsx",
+   "Value.xlsx"
+  ],
+  "2026-12-15 Appraisal": [
+   "Build.xlsx",
+   "Dwelling.xlsx",
+   "Excel.zip",
+   "Improvement.xlsx",
+   "Land.xlsx",
+   "Parcel.xlsx",
+   "Permit.xlsx",
+   "Sales010.xlsx",
+   "Sales020-277.xlsx",
+   "Sales410-610.xlsx",
+   "Tab-Delimited.zip"
+  ],
+  "2026-12-15 Tax Accounting": [
+   "Excel.zip",
+   "Parcel.xlsx",
+   "Payment2024.xlsx",
+   "Payment2025.xlsx",
+   "Payment2026.xlsx",
    "RentalContact.xlsx",
    "Sa.xlsx",
    "Tab-Delimited.zip",
