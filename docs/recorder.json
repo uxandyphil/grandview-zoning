@@ -1,6 +1,238 @@
 {
  "documents": [
   {
+   "inst": "202612160151492",
+   "type": "Affidavit",
+   "date": "2026-12-16",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "BURIGANA FAMILY TRUST TOD+2",
+    "Individual"
+   ],
+   "parcels": [
+    "030-000259-00"
+   ],
+   "legal": "Lt/Un 209~211 FS WAGENHALS ET AL AMENDED SUBD Pcl# 030-000259-00 Plt PB 4 PG 412-413 PT 209-211"
+  },
+  {
+   "inst": "202612160151156",
+   "type": "Deed",
+   "date": "2026-12-16",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "GRANDVIEW HEIGHTS CITY OF"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 2 CHESTER HEIGHTS SUBD Plt PB 7 PG 12 PT 2+2 , and 2 more"
+  },
+  {
+   "inst": "202612150151032",
+   "type": "Finan Statement Real Estate",
+   "date": "2026-12-15",
+   "from": [
+    "TRUSTARA LLC"
+   ],
+   "to": [
+    "RICHWOOD BANKING CO"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 6 URLIN TERRACE ADDN Plt PB 5 PG 299 PT 6"
+  },
+  {
+   "inst": "202612150150703",
+   "type": "Affidavit",
+   "date": "2026-12-15",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [
+    "030-001476-00"
+   ],
+   "legal": "Lt/Un 102 URLINS GRANDVIEW HEIGHTS SUBD Pcl# 030-001476-00 Plt PB 4 PG 332"
+  },
+  {
+   "inst": "202612140150098",
+   "type": "Release Of Mortgage",
+   "date": "2026-12-14",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 79 GRANDVIEW YARD PHASE 6 Plt PB 124 PG 56"
+  },
+  {
+   "inst": "202612110149648",
+   "type": "Release Of Mortgage",
+   "date": "2026-12-11",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "EDUCATION FIRST CREDIT UNION INC"
+   ],
+   "parcels": [
+    "030-000544-00"
+   ],
+   "legal": "Lt/Un 43 NORTHWEST BOULEWARD ADDN Pcl# 030-000544-00 Plt PB 10 PG 242"
+  },
+  {
+   "inst": "202612110149606",
+   "type": "Mortgage",
+   "date": "2026-12-11",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "LOWER LLC+2",
+    "Individual"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 617 FS WAGENTHALS ET AL AMENDED SUBD Pcl# 010-063002-00 Plt PB 4 PG 412"
+  },
+  {
+   "inst": "202612110149605",
+   "type": "Deed",
+   "date": "2026-12-11",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 617 F S WAGENTHALS ET AL AMENDED SUBD Pcl# 010-063002-00 Plt PB 4 PG 412"
+  },
+  {
+   "inst": "202612100149414",
+   "type": "Deed",
+   "date": "2026-12-10",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [
+    "030-001027-00"
+   ],
+   "legal": "Lt/Un 6 URLIN TERRACE SUBURBAN SUBD Pcl# 030-001027-00 Plt PB 5 PG 299 PT 6"
+  },
+  {
+   "inst": "202612100148822",
+   "type": "Assign Of Rents",
+   "date": "2026-12-10",
+   "from": [
+    "859 NORTHWEST LLC"
+   ],
+   "to": [
+    "LCNB NATIONAL BANK"
+   ],
+   "parcels": [
+    "030-002291-00"
+   ],
+   "legal": "Lt/Un 546~547 NORTHWEST BOULEVARD ADDN PLAT NO 4 Pcl# 030-002291-00 Plt PB 14 PG 6 PT 546"
+  },
+  {
+   "inst": "202612100148821",
+   "type": "Mortgage",
+   "date": "2026-12-10",
+   "from": [
+    "859 NORTHWEST LLC"
+   ],
+   "to": [
+    "LCNB NATIONAL BANK"
+   ],
+   "parcels": [],
+   "legal": "Lt/Un 546 NORTHWEST BOULEVARD ADDN PLAT NO 4 SUBDD Plt PB 14 PG 6 PT 546+2 , and 2 more"
+  },
+  {
+   "inst": "202612090148533",
+   "type": "Affidavit",
+   "date": "2026-12-09",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [
+    "030-002958-00"
+   ],
+   "legal": "Un 920C GRANDVIEW PASSAGE CONDO Pcl# 030-002958-00 Plt CB 217 PG 14 BLDG 2"
+  },
+  {
+   "inst": "202612090148489",
+   "type": "Mortgage",
+   "date": "2026-12-09",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "UNITED WHOLESALE MORTGAGE LLC+2",
+    "Individual"
+   ],
+   "parcels": [
+    "030-002068-00"
+   ],
+   "legal": "Lt/Un 30 GRANDVIEW SUBURBAN SUBD Pcl# 030-002068-00 Plt PB 4 PG 313 PT 30"
+  },
+  {
+   "inst": "202612090148488",
+   "type": "Deed",
+   "date": "2026-12-09",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [
+    "030-002068-00"
+   ],
+   "legal": "Lt/Un 30 GRANDVIEW SUBURBAN SUBD Pcl# 030-002068-00 Plt PB 4 PG 313"
+  },
+  {
+   "inst": "202612090148471",
+   "type": "Mortgage",
+   "date": "2026-12-09",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "GUARANTEED RATE INC+2",
+    "Individual"
+   ],
+   "parcels": [
+    "030-000901-00"
+   ],
+   "legal": "Lt/Un 191 NORTHWEST BOULEVARD ADDN PLAT NO 4 Pcl# 030-000901-00 Plt PB 14 PG 6"
+  },
+  {
+   "inst": "202612090148470",
+   "type": "Deed",
+   "date": "2026-12-09",
+   "from": [
+    "Individual"
+   ],
+   "to": [
+    "Individual"
+   ],
+   "parcels": [
+    "030-000901-00"
+   ],
+   "legal": "Lt/Un 191 NORTHWEST BOULEVARD ADDN PLAT NO 4 Pcl# 030-000901-00 Plt PB 14 PG 6"
+  },
+  {
    "inst": "202611180138462",
    "type": "Lien",
    "date": "2026-11-18",
@@ -5142,5 +5374,5 @@
    "legal": "Lt/Un 75~76 NORTHWEST BOULEVARD ADDN PLAT NO 4 Pcl# 030-001099-00 Plt PB 14 PG 6 PT 75-76"
   }
  ],
- "updated": "2026-12-16T20:08:02+00:00"
+ "updated": "2026-12-17T17:02:08+00:00"
 }
